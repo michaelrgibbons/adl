@@ -1,0 +1,10 @@
+flags:
+packages:
+  - lib0
+  - runtime
+  - compiler
+  - generated-tests
+extra-deps:
+resolver: lts-23.25
+system-ghc: true
+work-dir: .stack-work-adl
