@@ -1,0 +1,53 @@
+{
+    "annotations": [],
+    "decls": {
+        "Message": {
+            "annotations": [],
+            "name": "Message",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "other",
+                            "serializedName": "other",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "test27a",
+                                        "name": "Message"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "other2",
+                            "serializedName": "other2",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "test27a",
+                                        "name": "Message2"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        }
+    },
+    "imports": [
+        {
+            "moduleName": "sys.annotations"
+        }
+    ],
+    "name": "test27"
+}

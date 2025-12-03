@@ -1,0 +1,136 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [
+        "JavaPackage",
+        "JavaGenerate",
+        "JavaCustomType"
+    ],
+    "m_decls": {
+        "JavaCustomType": {
+            "d_annotations": [
+                {
+                    "key": {
+                        "sn_moduleName": "",
+                        "sn_name": "Doc"
+                    },
+                    "value": "ADL declaration annotation to specify that a custom type\nshould be used\n"
+                }
+            ],
+            "d_name": "JavaCustomType",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "javaname",
+                            "f_serializedName": "javaname",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "String"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": "",
+                            "f_name": "ctorjavaname",
+                            "f_serializedName": "ctorjavaname",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "String"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "helpers",
+                            "f_serializedName": "helpers",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "String"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": false,
+                            "f_name": "generateType",
+                            "f_serializedName": "generateType",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Bool"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "JavaGenerate": {
+            "d_annotations": [
+                {
+                    "key": {
+                        "sn_moduleName": "",
+                        "sn_name": "Doc"
+                    },
+                    "value": "ADL module or declaration annotation to control\nwhether code is actually generated.\n"
+                }
+            ],
+            "d_name": "JavaGenerate",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "Bool"
+                        }
+                    },
+                    "t_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "JavaPackage": {
+            "d_annotations": [
+                {
+                    "key": {
+                        "sn_moduleName": "",
+                        "sn_name": "Doc"
+                    },
+                    "value": "ADL module annotation to specify a target java package.\n"
+                }
+            ],
+            "d_name": "JavaPackage",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "String"
+                        }
+                    },
+                    "t_typeParams": []
+                }
+            },
+            "d_version": null
+        }
+    },
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "adlc.config.java"
+}

@@ -1,0 +1,110 @@
+{
+    "m0_annotations": [],
+    "m0_decls": [
+        {
+            "Decl0_Decl": {
+                "d_annotations": [
+                    {
+                        "key": {
+                            "sn_moduleName": "",
+                            "sn_name": "Doc"
+                        },
+                        "value": "A docstring\n"
+                    },
+                    {
+                        "key": {
+                            "sn_moduleName": "",
+                            "sn_name": "X"
+                        },
+                        "value": null
+                    }
+                ],
+                "d_name": "S1",
+                "d_type": {
+                    "Decl_Struct": {
+                        "s_fields": [
+                            {
+                                "f_annotations": [
+                                    {
+                                        "key": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "Doc"
+                                        },
+                                        "value": "Another docstring\n"
+                                    },
+                                    {
+                                        "key": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "X"
+                                        },
+                                        "value": null
+                                    }
+                                ],
+                                "f_name": "field",
+                                "f_serializedName": "field",
+                                "f_type": {
+                                    "parameters": [],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "String"
+                                    }
+                                }
+                            }
+                        ],
+                        "s_typeParams": []
+                    }
+                },
+                "d_version": null
+            }
+        },
+        {
+            "Decl0_Decl": {
+                "d_annotations": [
+                    {
+                        "key": {
+                            "sn_moduleName": "",
+                            "sn_name": "TypescriptGenerate"
+                        },
+                        "value": false
+                    }
+                ],
+                "d_name": "S2",
+                "d_type": {
+                    "Decl_Struct": {
+                        "s_fields": [],
+                        "s_typeParams": []
+                    }
+                },
+                "d_version": null
+            }
+        },
+        {
+            "Decl0_Decl": {
+                "d_annotations": [],
+                "d_name": "X",
+                "d_type": {
+                    "Decl_Typedef": {
+                        "t_typeExpr": {
+                            "parameters": [],
+                            "typeRef": {
+                                "sn_moduleName": "",
+                                "sn_name": "Void"
+                            }
+                        },
+                        "t_typeParams": []
+                    }
+                },
+                "d_version": null
+            }
+        }
+    ],
+    "m0_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        },
+        {
+            "Import_Module": "adlc.config.typescript"
+        }
+    ],
+    "m0_name": "test23"
+}

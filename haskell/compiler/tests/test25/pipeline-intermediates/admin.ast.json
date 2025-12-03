@@ -1,0 +1,148 @@
+{
+    "annotations": [],
+    "decls": {
+        "AdminApiRequests": {
+            "annotations": [],
+            "name": "AdminApiRequests",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": {
+                                    "path": "/admin/query"
+                                }
+                            },
+                            "name": "query",
+                            "serializedName": "query",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "reference": {
+                                                "moduleName": "",
+                                                "name": "DbRow"
+                                            }
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "HttpGet"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "DbRow": {
+            "annotations": [],
+            "name": "DbRow",
+            "type_": {
+                "type_": {
+                    "typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "primitive": "Json"
+                        }
+                    },
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "Holder": {
+            "annotations": [],
+            "name": "Holder",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": {
+                                    "query": {
+                                        "path": "/admin/query"
+                                    }
+                                }
+                            },
+                            "name": "admin",
+                            "serializedName": "admin",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "AdminApiRequests"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "HttpGet": {
+            "annotations": [],
+            "name": "HttpGet",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "path",
+                            "serializedName": "path",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "String"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": null
+                            },
+                            "name": "otype",
+                            "serializedName": "otype",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "typeParam": "O"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "primitive": "TypeToken"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": [
+                        "O"
+                    ]
+                }
+            },
+            "version": "nothing"
+        }
+    },
+    "imports": [
+        {
+            "moduleName": "sys.annotations"
+        }
+    ],
+    "name": "admin"
+}

@@ -1,0 +1,208 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [
+        "Picture",
+        "Circle",
+        "Rectangle",
+        "Translated"
+    ],
+    "m_decls": {
+        "Circle": {
+            "d_annotations": [],
+            "d_name": "Circle",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "radius",
+                            "f_serializedName": "radius",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Double"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "Picture": {
+            "d_annotations": [],
+            "d_name": "Picture",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "circle",
+                            "f_serializedName": "circle",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Named": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "Circle"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "rectangle",
+                            "f_serializedName": "rectangle",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Named": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "Rectangle"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "composed",
+                            "f_serializedName": "composed",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "RT_Named": {
+                                                "sn_moduleName": "",
+                                                "sn_name": "Picture"
+                                            }
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "RT_Primitive": "Vector"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "translated",
+                            "f_serializedName": "translated",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "RT_Named": {
+                                                "sn_moduleName": "",
+                                                "sn_name": "Picture"
+                                            }
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "RT_Named": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "Translated"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "Rectangle": {
+            "d_annotations": [],
+            "d_name": "Rectangle",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "width",
+                            "f_serializedName": "width",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Double"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "height",
+                            "f_serializedName": "height",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Double"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "Translated": {
+            "d_annotations": [],
+            "d_name": "Translated",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_default": 0,
+                            "f_name": "xoffset",
+                            "f_serializedName": "xoffset",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Double"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": 0,
+                            "f_name": "yoffset",
+                            "f_serializedName": "yoffset",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Double"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "object",
+                            "f_serializedName": "object",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Param": "T"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "d_version": null
+        }
+    },
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "picture"
+}

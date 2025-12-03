@@ -1,0 +1,66 @@
+{
+    "annotations": [],
+    "decls": {
+        "Test": {
+            "annotations": [
+                {
+                    "k": {
+                        "moduleName": "sys.annotations",
+                        "name": "Doc"
+                    },
+                    "v": "An example with weird \"quoting\" conventions, designed to break things\n"
+                }
+            ],
+            "name": "Test",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [
+                                {
+                                    "k": {
+                                        "moduleName": "sys.annotations",
+                                        "name": "Doc"
+                                    },
+                                    "v": "\"foo\" as a field\n"
+                                }
+                            ],
+                            "default": {
+                                "just": {
+                                    " ": "baz",
+                                    "\"": "baz",
+                                    "$": "bar",
+                                    "'": "baz",
+                                    "degrees": "°"
+                                }
+                            },
+                            "name": "foo",
+                            "serializedName": "foo",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "primitive": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "primitive": "StringMap"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        }
+    },
+    "imports": [
+        {
+            "moduleName": "sys.annotations"
+        }
+    ],
+    "name": "test29"
+}

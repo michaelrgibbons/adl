@@ -1,0 +1,166 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [
+        "A",
+        "B",
+        "X",
+        "Y"
+    ],
+    "m_decls": {
+        "A": {
+            "d_annotations": [
+                {
+                    "key": {
+                        "sn_moduleName": "",
+                        "sn_name": "Doc"
+                    },
+                    "value": "A monomorphic struct\n"
+                }
+            ],
+            "d_name": "A",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "x",
+                            "f_serializedName": "x",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Int32"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "v",
+                            "f_serializedName": "v",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "String"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "B": {
+            "d_annotations": [
+                {
+                    "key": {
+                        "sn_moduleName": "",
+                        "sn_name": "Doc"
+                    },
+                    "value": "A polymorphic union\n"
+                }
+            ],
+            "d_name": "B",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "x",
+                            "f_serializedName": "x",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "T"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "v",
+                            "f_serializedName": "v",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "String"
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "X": {
+            "d_annotations": [],
+            "d_name": "X",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Vector"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "B"
+                        }
+                    },
+                    "t_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "Y": {
+            "d_annotations": [],
+            "d_name": "Y",
+            "d_type": {
+                "Decl_Newtype": {
+                    "n_default": null,
+                    "n_typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Float"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "B"
+                        }
+                    },
+                    "n_typeParams": []
+                }
+            },
+            "d_version": null
+        }
+    },
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "test"
+}

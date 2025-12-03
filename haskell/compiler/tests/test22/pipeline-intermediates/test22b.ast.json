@@ -1,0 +1,58 @@
+{
+    "annotations": [
+        {
+            "k": {
+                "moduleName": "adlc.config.java",
+                "name": "JavaPackage"
+            },
+            "v": "com.custom2.adl.test22b"
+        }
+    ],
+    "decls": {
+        "Y": {
+            "annotations": [],
+            "name": "Y",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "field",
+                            "serializedName": "field",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "test22a",
+                                        "name": "X"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        }
+    },
+    "imports": [
+        {
+            "moduleName": "sys.annotations"
+        },
+        {
+            "scopedName": {
+                "moduleName": "adlc.config.java",
+                "name": "JavaPackage"
+            }
+        },
+        {
+            "scopedName": {
+                "moduleName": "test22a",
+                "name": "X"
+            }
+        }
+    ],
+    "name": "test22b"
+}

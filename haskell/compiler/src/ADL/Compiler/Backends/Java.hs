@@ -1,6 +1,7 @@
 {-# LANGUAGE OverloadedStrings, FlexibleInstances #-}
 module ADL.Compiler.Backends.Java(
   generate,
+  generateFromRModules,
   JavaFlags(..),
   CodeGenProfile(..),
   defaultCodeGenProfile,
@@ -54,6 +55,19 @@ generate af jf fileWriter moduleNames = catchAllExceptions  $ do
   when (jf_includeRuntime jf) $ do
     imports2 <- generateModules af jf fileWriter sysModules
     generateRuntime jf fileWriter (imports1 <> imports2)
+
+-- | Generate Java code from pre-loaded RModules (for roundtrip testing)
+generateFromRModules :: JavaFlags -> FileWriter -> [ModuleName] -> RModuleMap -> EIOT ()
+generateFromRModules jf fileWriter moduleNames rmm = catchAllExceptions $ do
+  let cgp = jf_codeGenProfile jf
+  let ms = filter (\rm -> m_name rm `elem` moduleNames) (Map.elems rmm)
+  forM_ ms $ \mod -> do
+    when (generateCode (m_annotations mod)) $ do
+      _ <- generateModule jf fileWriter
+                          (const cgp)
+                          (mkJavaPackageFn cgp rmm (jf_package jf))
+                          mod
+      return ()
 
 generateModules :: AdlFlags -> JavaFlags -> FileWriter -> [ModuleName] -> EIOT (Set.Set JavaClass)
 generateModules af jf fileWriter moduleNames = do

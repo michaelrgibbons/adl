@@ -1,0 +1,57 @@
+{
+    "m0_annotations": [
+        {
+            "key": {
+                "sn_moduleName": "",
+                "sn_name": "JavaPackage"
+            },
+            "value": "com.custom2.adl.test22b"
+        }
+    ],
+    "m0_decls": [
+        {
+            "Decl0_Decl": {
+                "d_annotations": [],
+                "d_name": "Y",
+                "d_type": {
+                    "Decl_Struct": {
+                        "s_fields": [
+                            {
+                                "f_annotations": [],
+                                "f_name": "field",
+                                "f_serializedName": "field",
+                                "f_type": {
+                                    "parameters": [],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "X"
+                                    }
+                                }
+                            }
+                        ],
+                        "s_typeParams": []
+                    }
+                },
+                "d_version": null
+            }
+        }
+    ],
+    "m0_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        },
+        {
+            "Import_ScopedName": {
+                "sn_moduleName": "adlc.config.java",
+                "sn_name": "JavaPackage"
+            }
+        },
+        {
+            "Import_ScopedName": {
+                "sn_moduleName": "test22a",
+                "sn_name": "X"
+            }
+        }
+    ],
+    "m0_name": "test22b"
+}

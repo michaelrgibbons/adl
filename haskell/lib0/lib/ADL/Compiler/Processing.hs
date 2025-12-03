@@ -37,6 +37,21 @@ module ADL.Compiler.Processing(
   topologicalSort,
   TypeExprRT,
   typeExprTypeParams,
+  -- Pipeline intermediate exports
+  LoadCtx(..),
+  LoadCtxDebug(..),
+  ModuleResolutionInfo(..),
+  PackageDebugInfo(..),
+  buildLoadContextWithDebug,
+  parseModule0,
+  loadModule0,
+  loadSModuleWithDebug,
+  loadSModules,
+  loadFile,
+  checkRModules,
+  -- Module0 to SModule conversion (for roundtrip testing)
+  module0ToSModule,
+  mergeAnnotations,
 ) where
 
 import Prelude
@@ -152,10 +167,7 @@ parseAndCheckFile log file extraFiles = do
     m0 <- parseFile file
     m0Extras <- mapM parseFile extraFiles
     m1 <- addDefaultImports <$> mergeModules m0 m0Extras
-    m2 <- mergeAnnotations' m1
-    m3 <- checkDeclarations m2
-    let m4 = liftSerializedNames m3
-    return m4
+    module0ToSModule m1
   where
     parseFile :: FilePath -> EIO T.Text (Module0 Decl0)
     parseFile fpath = do
@@ -175,6 +187,24 @@ parseAndCheckFile log file extraFiles = do
           , m0_annotations=m0_annotations ma <> m0_annotations mb
           }
 
+    addDefaultImports :: Module0 Decl0 -> Module0 Decl0
+    addDefaultImports m = m{m0_imports=extraImports<>m0_imports m}
+      where
+        extraImports | m0_name m `elem` defModules = []
+                     | otherwise = map Import_Module defModules
+        defModules = [ModuleName ["sys","annotations"]]
+
+-- | Convert Module0 (with Decl0) to SModule
+-- This performs annotation merging, declaration checking, and serialized name lifting.
+-- Used for roundtrip testing from module0.json.
+-- Note: This assumes sys.annotations import has already been added if needed.
+module0ToSModule :: Module0 Decl0 -> EIO T.Text SModule
+module0ToSModule m1 = do
+    m2 <- mergeAnnotations' m1
+    m3 <- checkDeclarations m2
+    let m4 = liftSerializedNames m3
+    return m4
+  where
     checkDeclarations :: Module0 SDecl -> EIO T.Text SModule
     checkDeclarations (Module0 n i decls0 anns) = do
       let declMap = foldr (\d -> Map.insertWith (++)  (d_name d) [d]) Map.empty decls0
@@ -205,13 +235,6 @@ parseAndCheckFile log file extraFiles = do
       case unusedAnnotations of
         [] -> return m
         _ -> eioError (template "No declarations for annotation(s): $1" [T.intercalate "," unusedAnnotations])
-
-    addDefaultImports :: Module0 Decl0 -> Module0 Decl0
-    addDefaultImports m = m{m0_imports=extraImports<>m0_imports m}
-      where
-        extraImports | m0_name m `elem` defModules = []
-                     | otherwise = map Import_Module defModules
-        defModules = [ModuleName ["sys","annotations"]]
 
 data Duplicate = D_Field T.Text Ident Ident
                | D_Param T.Text Ident Ident
@@ -1064,3 +1087,127 @@ parseModuleName:: String -> EIOT ModuleName
 parseModuleName s = case P.fromString P.moduleName s of
   Left _ -> eioError (template "invalid module name '$1'" [T.pack s] )
   Right mn -> pure mn
+
+-- ============================================================================
+-- Pipeline Intermediate Debug Support
+-- ============================================================================
+
+-- | Debug information about a package found during search path resolution
+data PackageDebugInfo = PackageDebugInfo {
+  pdi_path :: FilePath,
+  pdi_name :: T.Text,
+  pdi_dependencies :: [(T.Text, FilePath)]  -- (type, resolved path)
+} deriving (Show)
+
+-- | Debug information about how a module was resolved
+data ModuleResolutionInfo = ModuleResolutionInfo {
+  mri_moduleName :: ModuleName,
+  mri_candidatesChecked :: [(FilePath, Bool)],  -- (path, exists)
+  mri_resolvedPath :: Maybe FilePath,
+  mri_mergeFiles :: [FilePath]
+} deriving (Show)
+
+-- | Debug information about the load context
+data LoadCtxDebug = LoadCtxDebug {
+  lcd_searchPaths :: [FilePath],           -- CLI -I paths
+  lcd_resolvedPaths :: [FilePath],         -- After package expansion
+  lcd_mergeExtensions :: [String],         -- Merge file extensions
+  lcd_packages :: [PackageDebugInfo],      -- Packages found
+  lcd_moduleResolutions :: [ModuleResolutionInfo]  -- Per-module info (populated during loading)
+} deriving (Show)
+
+-- | Build load context with debug information
+buildLoadContextWithDebug :: AdlFlags -> EIOT (LoadCtx, LoadCtxDebug)
+buildLoadContextWithDebug af = do
+  packageDirs <- findPackageDirs (af_searchPath af)
+
+  let lc = LoadCtx {
+    lc_log = af_log af,
+    lc_findm = moduleFinder packageDirs,
+    lc_filesetfn = fileSetGenerator (af_mergeFileExtensions af)
+  }
+
+  let debug = LoadCtxDebug {
+    lcd_searchPaths = af_searchPath af,
+    lcd_resolvedPaths = packageDirs,
+    lcd_mergeExtensions = af_mergeFileExtensions af,
+    lcd_packages = [],  -- TODO: populate from package files
+    lcd_moduleResolutions = []  -- Populated during module loading
+  }
+
+  pure (lc, debug)
+
+  where
+    findPackageDirs :: [FilePath] -> EIOT [FilePath]
+    findPackageDirs searchPath = do
+      pset <- foldM (addPackage ".") Set.empty searchPath
+      let packageDirs = Set.elems pset
+      liftIO $ af_log af ("final search path: " <> show packageDirs)
+      pure packageDirs
+
+    addPackage :: FilePath -> Set.Set FilePath -> FilePath -> EIOT (Set.Set FilePath)
+    addPackage root pset packageDir = do
+      if Set.member packageDir pset
+        then pure pset
+        else do
+          let pset' = Set.insert packageDir pset
+          deps <- af_getPackageDeps af (af_log af) packageDir
+          foldM (addPackage packageDir) pset' deps
+
+-- | Parse a file to Module0 (before annotation merging)
+parseModule0 :: (String -> IO ()) -> FilePath -> [FilePath] -> EIO T.Text (Module0 Decl0)
+parseModule0 log file extraFiles = do
+  m0 <- parseFile file
+  m0Extras <- mapM parseFile extraFiles
+  addDefaultImports <$> mergeModules m0 m0Extras
+  where
+    parseFile :: FilePath -> EIO T.Text (Module0 Decl0)
+    parseFile fpath = do
+      liftIO (log ("Reading " <> fpath <> "..."))
+      mapError (T.pack . show) $ eioFromEither $ P.fromFile P.moduleFile fpath
+
+    mergeModules :: Module0 Decl0 -> [Module0 Decl0] -> EIO T.Text (Module0 Decl0)
+    mergeModules m extrams = case (filter (\em -> m0_name em /= m0_name m)) extrams of
+      [] -> return (foldr merge m extrams)
+      badms -> eioError (template "Unable to merge module(s) $1 into module $2"
+                         [T.intercalate ", " (map (formatText . m0_name) badms), formatText (m0_name m)])
+      where
+        merge :: Module0 Decl0 -> Module0 Decl0 -> Module0 Decl0
+        merge ma mb = ma
+          { m0_imports = m0_imports ma <> m0_imports mb
+          , m0_decls = m0_decls ma <> m0_decls mb
+          , m0_annotations = m0_annotations ma <> m0_annotations mb
+          }
+
+    addDefaultImports :: Module0 Decl0 -> Module0 Decl0
+    addDefaultImports m = m{m0_imports = extraImports <> m0_imports m}
+      where
+        extraImports | m0_name m `elem` defModules = []
+                     | otherwise = map Import_Module defModules
+        defModules = [ModuleName ["sys", "annotations"]]
+
+-- | Load a file to Module0 with debug info about resolution
+loadModule0 :: LoadCtx -> FilePath -> EIO T.Text (Module0 Decl0, ModuleResolutionInfo)
+loadModule0 lc fpath = do
+  extraFiles <- liftIO (filterM doesFileExist (lc_filesetfn lc fpath))
+  m0 <- parseModule0 (lc_log lc) fpath extraFiles
+  let debugInfo = ModuleResolutionInfo {
+    mri_moduleName = m0_name m0,
+    mri_candidatesChecked = [(fpath, True)],
+    mri_resolvedPath = Just fpath,
+    mri_mergeFiles = extraFiles
+  }
+  return (m0, debugInfo)
+
+-- | Load and parse an SModule with debug information
+loadSModuleWithDebug :: LoadCtx -> FilePath -> EIO T.Text (SModule, ModuleResolutionInfo)
+loadSModuleWithDebug lc fpath = do
+  extraFiles <- liftIO (filterM doesFileExist (lc_filesetfn lc fpath))
+  sm <- parseAndCheckFile (lc_log lc) fpath extraFiles
+  let debugInfo = ModuleResolutionInfo {
+    mri_moduleName = m_name sm,
+    mri_candidatesChecked = [(fpath, True)],
+    mri_resolvedPath = Just fpath,
+    mri_mergeFiles = extraFiles
+  }
+  return (sm, debugInfo)

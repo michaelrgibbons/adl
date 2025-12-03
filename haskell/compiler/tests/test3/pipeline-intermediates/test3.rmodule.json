@@ -1,0 +1,640 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [
+        "A",
+        "XY",
+        "B",
+        "U",
+        "E",
+        "S"
+    ],
+    "m_decls": {
+        "A": {
+            "d_annotations": [],
+            "d_name": "A",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "f_int",
+                            "f_serializedName": "f_int",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Int16"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f_string",
+                            "f_serializedName": "f_string",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "String"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": false,
+                            "f_name": "f_bool",
+                            "f_serializedName": "f_bool",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Bool"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "B": {
+            "d_annotations": [],
+            "d_name": "B",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "f_t",
+                            "f_serializedName": "f_t",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Param": "T"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f_string",
+                            "f_serializedName": "f_string",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "String"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f_tvec",
+                            "f_serializedName": "f_tvec",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "RT_Param": "T"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "RT_Primitive": "Vector"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f_xy",
+                            "f_serializedName": "f_xy",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "RT_Param": "T"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "RT_Named": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "XY"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "E": {
+            "d_annotations": [],
+            "d_name": "E",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "v1",
+                            "f_serializedName": "v1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Void"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "v2",
+                            "f_serializedName": "v2",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Void"
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "S": {
+            "d_annotations": [],
+            "d_name": "S",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_default": null,
+                            "f_name": "f_void",
+                            "f_serializedName": "f_void",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Void"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": true,
+                            "f_name": "f_bool",
+                            "f_serializedName": "f_bool",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Bool"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": -5,
+                            "f_name": "f_int8",
+                            "f_serializedName": "f_int8",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Int8"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": -10000,
+                            "f_name": "f_int16",
+                            "f_serializedName": "f_int16",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Int16"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": 56,
+                            "f_name": "f_int32",
+                            "f_serializedName": "f_int32",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Int32"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": 40000,
+                            "f_name": "f_int64",
+                            "f_serializedName": "f_int64",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Int64"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": 32,
+                            "f_name": "f_word8",
+                            "f_serializedName": "f_word8",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Word8"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": 50000,
+                            "f_name": "f_word16",
+                            "f_serializedName": "f_word16",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Word16"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": 124456,
+                            "f_name": "f_word32",
+                            "f_serializedName": "f_word32",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Word32"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": 2344,
+                            "f_name": "f_word64",
+                            "f_serializedName": "f_word64",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Word64"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": 0.5,
+                            "f_name": "f_float",
+                            "f_serializedName": "f_float",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Float"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": 0.45,
+                            "f_name": "f_double",
+                            "f_serializedName": "f_double",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Double"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": "aGVsbG8=",
+                            "f_name": "f_bytes",
+                            "f_serializedName": "f_bytes",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Bytes"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": "abcd",
+                            "f_name": "f_string",
+                            "f_serializedName": "f_string",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "String"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": [
+                                "xy",
+                                "ab"
+                            ],
+                            "f_name": "f_vstring",
+                            "f_serializedName": "f_vstring",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "RT_Primitive": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "RT_Primitive": "Vector"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": {
+                                "f_int": 0,
+                                "f_string": "xyz"
+                            },
+                            "f_name": "f_a",
+                            "f_serializedName": "f_a",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Named": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "A"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": {
+                                "f_int": 45
+                            },
+                            "f_name": "f_u",
+                            "f_serializedName": "f_u",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Named": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "U"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": "f_void",
+                            "f_name": "f_u1",
+                            "f_serializedName": "f_u1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Named": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "U"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": "v2",
+                            "f_name": "f_e",
+                            "f_serializedName": "f_e",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Named": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "E"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f_t",
+                            "f_serializedName": "f_t",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Param": "T"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": {
+                                "f_string": "yikes",
+                                "f_t": 56,
+                                "f_tvec": [
+                                    1,
+                                    2,
+                                    3
+                                ],
+                                "f_xy": {
+                                    "x": 5,
+                                    "y": 5
+                                }
+                            },
+                            "f_name": "f_bint16",
+                            "f_serializedName": "f_bint16",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "RT_Primitive": "Int16"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "RT_Named": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "B"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": {
+                                "a": 45,
+                                "b": 47
+                            },
+                            "f_name": "f_smap",
+                            "f_serializedName": "f_smap",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "RT_Primitive": "Int32"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "RT_Primitive": "StringMap"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": null,
+                            "f_name": "f_json1",
+                            "f_serializedName": "f_json1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Json"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": [
+                                {
+                                    "v1": 27,
+                                    "v2": "abcde"
+                                },
+                                true
+                            ],
+                            "f_name": "f_json2",
+                            "f_serializedName": "f_json2",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Json"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": null,
+                            "f_name": "f_nt",
+                            "f_serializedName": "f_nt",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "RT_Param": "T"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "RT_Primitive": "Nullable"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "U": {
+            "d_annotations": [],
+            "d_name": "U",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "f_int",
+                            "f_serializedName": "f_int",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Int16"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f_string",
+                            "f_serializedName": "f_string",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "String"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f_void",
+                            "f_serializedName": "f_void",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Void"
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "XY": {
+            "d_annotations": [],
+            "d_name": "XY",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "x",
+                            "f_serializedName": "x",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Param": "T"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "y",
+                            "f_serializedName": "y",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Param": "T"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "d_version": null
+        }
+    },
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "test3"
+}

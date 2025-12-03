@@ -1,0 +1,485 @@
+{
+    "annotations": [],
+    "decls": {
+        "Pair": {
+            "annotations": [],
+            "name": "Pair",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "v1",
+                            "serializedName": "v1",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "A"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "v2",
+                            "serializedName": "v2",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "B"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": [
+                        "A",
+                        "B"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "T1": {
+            "annotations": [],
+            "name": "T1",
+            "type_": {
+                "type_": {
+                    "typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "primitive": "Int32"
+                        }
+                    },
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "T2": {
+            "annotations": [],
+            "name": "T2",
+            "type_": {
+                "type_": {
+                    "typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "A"
+                                }
+                            },
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Int32"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "reference": {
+                                "moduleName": "",
+                                "name": "Pair"
+                            }
+                        }
+                    },
+                    "typeParams": [
+                        "A"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "T3": {
+            "annotations": [],
+            "name": "T3",
+            "type_": {
+                "type_": {
+                    "typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "A"
+                                }
+                            },
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "B"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "reference": {
+                                "moduleName": "",
+                                "name": "Pair"
+                            }
+                        }
+                    },
+                    "typeParams": [
+                        "A",
+                        "B"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "X1": {
+            "annotations": [],
+            "name": "X1",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "f1",
+                            "serializedName": "f1",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Int32"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "f2",
+                            "serializedName": "f2",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "T1"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "f3",
+                            "serializedName": "f3",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "primitive": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "T2"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "f4",
+                            "serializedName": "f4",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "primitive": "String"
+                                        }
+                                    },
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "primitive": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "T3"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "f5",
+                            "serializedName": "f5",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "reference": {
+                                                "moduleName": "",
+                                                "name": "T1"
+                                            }
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "primitive": "Vector"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "f6",
+                            "serializedName": "f6",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [
+                                            {
+                                                "parameters": [],
+                                                "typeRef": {
+                                                    "primitive": "String"
+                                                }
+                                            }
+                                        ],
+                                        "typeRef": {
+                                            "reference": {
+                                                "moduleName": "",
+                                                "name": "T2"
+                                            }
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "primitive": "Vector"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "f7",
+                            "serializedName": "f7",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [
+                                            {
+                                                "parameters": [],
+                                                "typeRef": {
+                                                    "primitive": "String"
+                                                }
+                                            },
+                                            {
+                                                "parameters": [],
+                                                "typeRef": {
+                                                    "primitive": "String"
+                                                }
+                                            }
+                                        ],
+                                        "typeRef": {
+                                            "reference": {
+                                                "moduleName": "",
+                                                "name": "T3"
+                                            }
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "primitive": "Vector"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "X2": {
+            "annotations": [],
+            "name": "X2",
+            "type_": {
+                "union_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "f1",
+                            "serializedName": "f1",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Int32"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "f2",
+                            "serializedName": "f2",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "T1"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "f3",
+                            "serializedName": "f3",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "primitive": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "T2"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "f4",
+                            "serializedName": "f4",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "primitive": "String"
+                                        }
+                                    },
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "primitive": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "T3"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "f5",
+                            "serializedName": "f5",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "reference": {
+                                                "moduleName": "",
+                                                "name": "T1"
+                                            }
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "primitive": "Vector"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "f6",
+                            "serializedName": "f6",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [
+                                            {
+                                                "parameters": [],
+                                                "typeRef": {
+                                                    "primitive": "String"
+                                                }
+                                            }
+                                        ],
+                                        "typeRef": {
+                                            "reference": {
+                                                "moduleName": "",
+                                                "name": "T2"
+                                            }
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "primitive": "Vector"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "f7",
+                            "serializedName": "f7",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [
+                                            {
+                                                "parameters": [],
+                                                "typeRef": {
+                                                    "primitive": "String"
+                                                }
+                                            },
+                                            {
+                                                "parameters": [],
+                                                "typeRef": {
+                                                    "primitive": "String"
+                                                }
+                                            }
+                                        ],
+                                        "typeRef": {
+                                            "reference": {
+                                                "moduleName": "",
+                                                "name": "T3"
+                                            }
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "primitive": "Vector"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        }
+    },
+    "imports": [
+        {
+            "moduleName": "sys.annotations"
+        }
+    ],
+    "name": "test17"
+}

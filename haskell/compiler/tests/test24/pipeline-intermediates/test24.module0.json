@@ -1,0 +1,270 @@
+{
+    "m0_annotations": [],
+    "m0_decls": [
+        {
+            "Decl0_Decl": {
+                "d_annotations": [],
+                "d_name": "PostReq",
+                "d_type": {
+                    "Decl_Struct": {
+                        "s_fields": [
+                            {
+                                "f_annotations": [],
+                                "f_name": "path",
+                                "f_serializedName": "path",
+                                "f_type": {
+                                    "parameters": [],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "String"
+                                    }
+                                }
+                            },
+                            {
+                                "f_annotations": [],
+                                "f_default": null,
+                                "f_name": "reqBodyType",
+                                "f_serializedName": "reqBodyType",
+                                "f_type": {
+                                    "parameters": [
+                                        {
+                                            "parameters": [],
+                                            "typeRef": {
+                                                "sn_moduleName": "",
+                                                "sn_name": "I"
+                                            }
+                                        }
+                                    ],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "TypeToken"
+                                    }
+                                }
+                            },
+                            {
+                                "f_annotations": [],
+                                "f_default": null,
+                                "f_name": "respType",
+                                "f_serializedName": "respType",
+                                "f_type": {
+                                    "parameters": [
+                                        {
+                                            "parameters": [],
+                                            "typeRef": {
+                                                "sn_moduleName": "",
+                                                "sn_name": "O"
+                                            }
+                                        }
+                                    ],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "TypeToken"
+                                    }
+                                }
+                            }
+                        ],
+                        "s_typeParams": [
+                            "I",
+                            "O"
+                        ]
+                    }
+                },
+                "d_version": null
+            }
+        },
+        {
+            "Decl0_Decl": {
+                "d_annotations": [],
+                "d_name": "CrudReqs",
+                "d_type": {
+                    "Decl_Struct": {
+                        "s_fields": [
+                            {
+                                "f_annotations": [],
+                                "f_name": "create",
+                                "f_serializedName": "create",
+                                "f_type": {
+                                    "parameters": [
+                                        {
+                                            "parameters": [],
+                                            "typeRef": {
+                                                "sn_moduleName": "",
+                                                "sn_name": "T"
+                                            }
+                                        },
+                                        {
+                                            "parameters": [],
+                                            "typeRef": {
+                                                "sn_moduleName": "",
+                                                "sn_name": "String"
+                                            }
+                                        }
+                                    ],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "PostReq"
+                                    }
+                                }
+                            },
+                            {
+                                "f_annotations": [],
+                                "f_name": "read",
+                                "f_serializedName": "read",
+                                "f_type": {
+                                    "parameters": [
+                                        {
+                                            "parameters": [],
+                                            "typeRef": {
+                                                "sn_moduleName": "",
+                                                "sn_name": "String"
+                                            }
+                                        },
+                                        {
+                                            "parameters": [],
+                                            "typeRef": {
+                                                "sn_moduleName": "",
+                                                "sn_name": "T"
+                                            }
+                                        }
+                                    ],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "PostReq"
+                                    }
+                                }
+                            }
+                        ],
+                        "s_typeParams": [
+                            "T"
+                        ]
+                    }
+                },
+                "d_version": null
+            }
+        },
+        {
+            "Decl0_Decl": {
+                "d_annotations": [],
+                "d_name": "Service",
+                "d_type": {
+                    "Decl_Struct": {
+                        "s_fields": [
+                            {
+                                "f_annotations": [],
+                                "f_default": {
+                                    "path": "/hello"
+                                },
+                                "f_name": "hello",
+                                "f_serializedName": "hello",
+                                "f_type": {
+                                    "parameters": [
+                                        {
+                                            "parameters": [],
+                                            "typeRef": {
+                                                "sn_moduleName": "",
+                                                "sn_name": "String"
+                                            }
+                                        },
+                                        {
+                                            "parameters": [],
+                                            "typeRef": {
+                                                "sn_moduleName": "",
+                                                "sn_name": "String"
+                                            }
+                                        }
+                                    ],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "PostReq"
+                                    }
+                                }
+                            },
+                            {
+                                "f_annotations": [],
+                                "f_default": {
+                                    "path": "/farewell"
+                                },
+                                "f_name": "farewell",
+                                "f_serializedName": "farewell",
+                                "f_type": {
+                                    "parameters": [
+                                        {
+                                            "parameters": [
+                                                {
+                                                    "parameters": [],
+                                                    "typeRef": {
+                                                        "sn_moduleName": "",
+                                                        "sn_name": "String"
+                                                    }
+                                                }
+                                            ],
+                                            "typeRef": {
+                                                "sn_moduleName": "",
+                                                "sn_name": "Nullable"
+                                            }
+                                        },
+                                        {
+                                            "parameters": [
+                                                {
+                                                    "parameters": [],
+                                                    "typeRef": {
+                                                        "sn_moduleName": "",
+                                                        "sn_name": "String"
+                                                    }
+                                                }
+                                            ],
+                                            "typeRef": {
+                                                "sn_moduleName": "",
+                                                "sn_name": "Nullable"
+                                            }
+                                        }
+                                    ],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "PostReq"
+                                    }
+                                }
+                            },
+                            {
+                                "f_annotations": [],
+                                "f_default": {
+                                    "create": {
+                                        "path": "/blobs/create"
+                                    },
+                                    "read": {
+                                        "path": "/blobs/read"
+                                    }
+                                },
+                                "f_name": "blobs",
+                                "f_serializedName": "blobs",
+                                "f_type": {
+                                    "parameters": [
+                                        {
+                                            "parameters": [],
+                                            "typeRef": {
+                                                "sn_moduleName": "",
+                                                "sn_name": "Json"
+                                            }
+                                        }
+                                    ],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "CrudReqs"
+                                    }
+                                }
+                            }
+                        ],
+                        "s_typeParams": []
+                    }
+                },
+                "d_version": null
+            }
+        }
+    ],
+    "m0_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m0_name": "test24"
+}

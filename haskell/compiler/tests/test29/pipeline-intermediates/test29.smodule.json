@@ -1,0 +1,69 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [
+        "Test"
+    ],
+    "m_decls": {
+        "Test": {
+            "d_annotations": [
+                {
+                    "key": {
+                        "sn_moduleName": "",
+                        "sn_name": "Doc"
+                    },
+                    "value": "An example with weird \"quoting\" conventions, designed to break things\n"
+                }
+            ],
+            "d_name": "Test",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [
+                                {
+                                    "key": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "Doc"
+                                    },
+                                    "value": "\"foo\" as a field\n"
+                                }
+                            ],
+                            "f_default": {
+                                " ": "baz",
+                                "\"": "baz",
+                                "$": "bar",
+                                "'": "baz",
+                                "degrees": "°"
+                            },
+                            "f_name": "foo",
+                            "f_serializedName": "foo",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "StringMap"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        }
+    },
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "test29"
+}

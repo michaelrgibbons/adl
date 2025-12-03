@@ -1,0 +1,88 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [
+        "Doc",
+        "SerializedName",
+        "SerializedWithInternalTag",
+        "CustomSerialization"
+    ],
+    "m_decls": {
+        "CustomSerialization": {
+            "d_annotations": [],
+            "d_name": "CustomSerialization",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "Bool"
+                        }
+                    },
+                    "t_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "Doc": {
+            "d_annotations": [],
+            "d_name": "Doc",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "String"
+                        }
+                    },
+                    "t_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "SerializedName": {
+            "d_annotations": [],
+            "d_name": "SerializedName",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "String"
+                        }
+                    },
+                    "t_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "SerializedWithInternalTag": {
+            "d_annotations": [],
+            "d_name": "SerializedWithInternalTag",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "tag",
+                            "f_serializedName": "tag",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "String"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        }
+    },
+    "m_imports": [],
+    "m_name": "sys.annotations"
+}

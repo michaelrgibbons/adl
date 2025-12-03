@@ -4,6 +4,7 @@ module ADL.Compiler.Backends.Haskell(
   HaskellModule(..),
   CustomType(..),
   generate,
+  generateFromRModules,
   )where
 
 import qualified Data.Map as Map
@@ -819,6 +820,21 @@ generate af hf fileWriter getCustomType moduleNames = catchAllExceptions $ do
   lc <- buildLoadContext af
   rmm <- loadAndCheckRModules lc moduleNames
   let ms = (if af_generateTransitive af then id else filter (\rm -> m_name rm `elem` moduleNames)) (Map.elems rmm)
+  forM_ ms $ \rm -> do
+    writeModuleFile (moduleMapper (hf_modulePrefix hf))
+                    (hf_runtimePackage hf)
+                    fileMapper
+                    getCustomType
+                    fileWriter
+                    rm
+  case hf_includeRuntime hf of
+    (Just runtimedir) -> liftIO $ generateRuntime hf fileWriter runtimedir
+    Nothing -> return ()
+
+-- | Generate Haskell code from pre-loaded RModules (for roundtrip testing)
+generateFromRModules :: HaskellFlags -> FileWriter -> (ScopedName -> RDecl -> Maybe CustomType) -> [ModuleName] -> RModuleMap -> EIOT ()
+generateFromRModules hf fileWriter getCustomType moduleNames rmm = catchAllExceptions $ do
+  let ms = filter (\rm -> m_name rm `elem` moduleNames) (Map.elems rmm)
   forM_ ms $ \rm -> do
     writeModuleFile (moduleMapper (hf_modulePrefix hf))
                     (hf_runtimePackage hf)

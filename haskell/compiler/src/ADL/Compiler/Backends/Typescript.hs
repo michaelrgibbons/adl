@@ -8,6 +8,7 @@ a typescript backend from an ADL file.
 {-# LANGUAGE OverloadedStrings #-}
 module ADL.Compiler.Backends.Typescript(
  generate,
+ generateFromRModules,
   TypescriptFlags(..),
   TypescriptStyle(..),
   ) where
@@ -52,6 +53,38 @@ generate af tf fileWriter moduleNames = catchAllExceptions  $ do
     return m'
   when (tsIncludeRuntime tf) (generateRuntime af tf fileWriter)
   when (tsIncludeResolver tf) (generateResolver af tf fileWriter ms)
+
+-- | Generate TypeScript code from pre-loaded RModules (for roundtrip testing)
+generateFromRModules :: TypescriptFlags -> FileWriter -> [ModuleName] -> RModuleMap -> EIOT ()
+generateFromRModules tf fileWriter moduleNames rmm = catchAllExceptions $ do
+  let ms = filter (\rm -> m_name rm `elem` moduleNames) (M.elems rmm)
+  ms' <- for ms $ \m -> do
+    let m' = fullyScopedModule m
+    when (generateCode (m_annotations m')) (generateModule tf fileWriter m')
+    return m'
+  when (tsIncludeResolver tf) (generateResolverFromModules tf fileWriter ms')
+
+-- | Generate resolver.ts from pre-loaded modules
+generateResolverFromModules :: TypescriptFlags -> FileWriter -> [RModule] -> EIOT ()
+generateResolverFromModules tf fileWriter ms = do
+  liftIO $ fileWriter "resolver.ts" (genCode code)
+  where
+    gms = sortOn m_name (filter (generateCode . m_annotations) ms)
+    code
+      =  cline "/* @generated from adl */"
+      <> ctemplate "import { declResolver, ScopedDecl } from \"$1\";" [runtimeFrom tf]
+      <> mconcat [ctemplate "import { _AST_MAP as $1 } from \"./$2$3\";" [moduleNameText m, modulePathText m, mext] | m <- gms]
+      <> cline ""
+      <> cline "export const ADL: { [key: string]: ScopedDecl } = {"
+      <> mconcat [ctemplate "  ...$1," [moduleNameText m] | m <- gms]
+      <> cline "};"
+      <> cline ""
+      <> cline "export const RESOLVER = declResolver(ADL);"
+    moduleNameText m = T.intercalate "_" (unModuleName (m_name m))
+    modulePathText m = T.intercalate "/" (unModuleName (m_name m))
+    mext = case tsStyle tf of
+             Tsc -> ""
+             Deno -> ".ts"
 
 -- JS.generate af (JS.JavascriptFlags {}) fileWriter
 generateRuntime :: AdlFlags -> TypescriptFlags -> FileWriter -> EIOT ()

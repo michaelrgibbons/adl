@@ -1,0 +1,35 @@
+{
+    "annotations": [],
+    "decls": {
+        "TypescriptGenerate": {
+            "annotations": [
+                {
+                    "k": {
+                        "moduleName": "sys.annotations",
+                        "name": "Doc"
+                    },
+                    "v": "ADL module or declaration annotation to control\nwhether code is actually generated.\n"
+                }
+            ],
+            "name": "TypescriptGenerate",
+            "type_": {
+                "type_": {
+                    "typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "primitive": "Bool"
+                        }
+                    },
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        }
+    },
+    "imports": [
+        {
+            "moduleName": "sys.annotations"
+        }
+    ],
+    "name": "adlc.config.typescript"
+}

@@ -1,4 +1,4 @@
-cabal-version:       3.14
+cabal-version:       3.0
 name:                adl-lib0
 version:             1.2.4
 synopsis:            adl bootstrap compiler library and exe
@@ -12,6 +12,7 @@ build-type:          Simple
 
 library
   hs-source-dirs:     lib
+  default-extensions: OverloadedStrings, ScopedTypeVariables, FlexibleInstances, NondecreasingIndentation
   ghc-options:       -fwarn-incomplete-patterns
   exposed-modules:    ADL.Compiler.AST
                     , ADL.Compiler.Backends.Verify
@@ -49,6 +50,7 @@ library
 
 executable adlc-bootstrap
   main-is:            Main.hs
+  default-extensions: OverloadedStrings, ScopedTypeVariables, FlexibleInstances, NondecreasingIndentation
   ghc-options:       -fwarn-incomplete-patterns
   other-modules:      BootstrapCustomTypes
   build-depends:      adl-lib0

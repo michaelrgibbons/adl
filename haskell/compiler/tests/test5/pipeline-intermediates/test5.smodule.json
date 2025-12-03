@@ -1,0 +1,727 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [
+        "U1",
+        "U2",
+        "U3",
+        "S1",
+        "U4",
+        "U5",
+        "U6",
+        "U7",
+        "U8",
+        "U9",
+        "S",
+        "List",
+        "Cell",
+        "U10",
+        "S10",
+        "U11",
+        "S11"
+    ],
+    "m_decls": {
+        "Cell": {
+            "d_annotations": [],
+            "d_name": "Cell",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "head",
+                            "f_serializedName": "head",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "T"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "tail",
+                            "f_serializedName": "tail",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "T"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "List"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "List": {
+            "d_annotations": [],
+            "d_name": "List",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "null",
+                            "f_serializedName": "null",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Void"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "cell",
+                            "f_serializedName": "cell",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "T"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Cell"
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "S": {
+            "d_annotations": [],
+            "d_name": "S",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_default": {
+                                "v1": "xx"
+                            },
+                            "f_name": "f1",
+                            "f_serializedName": "f1",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "U9"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": {
+                                "v2": 100
+                            },
+                            "f_name": "f2",
+                            "f_serializedName": "f2",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "U9"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": "v3",
+                            "f_name": "f3",
+                            "f_serializedName": "f3",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "U9"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "S1": {
+            "d_annotations": [],
+            "d_name": "S1",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_default": 100,
+                            "f_name": "f",
+                            "f_serializedName": "f",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Int16"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "S10": {
+            "d_annotations": [],
+            "d_name": "S10",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_default": "v2",
+                            "f_name": "f1",
+                            "f_serializedName": "f1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "U10"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": "v2",
+                            "f_name": "f2",
+                            "f_serializedName": "f2",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "U10"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Nullable"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": {
+                                "v1": 17
+                            },
+                            "f_name": "f3",
+                            "f_serializedName": "f3",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "U10"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": {
+                                "v1": 17
+                            },
+                            "f_name": "f4",
+                            "f_serializedName": "f4",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "U10"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Nullable"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "S11": {
+            "d_annotations": [],
+            "d_name": "S11",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_default": "VALUE2",
+                            "f_name": "f1",
+                            "f_serializedName": "f1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "U11"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": "VALUE2",
+                            "f_name": "f2",
+                            "f_serializedName": "f2",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "U11"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Nullable"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": {
+                                "VALUE1": 17
+                            },
+                            "f_name": "f3",
+                            "f_serializedName": "f3",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "U11"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": {
+                                "VALUE1": 17
+                            },
+                            "f_name": "f4",
+                            "f_serializedName": "f4",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "U11"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Nullable"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "U1": {
+            "d_annotations": [],
+            "d_name": "U1",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "v",
+                            "f_serializedName": "v",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Void"
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "U10": {
+            "d_annotations": [],
+            "d_name": "U10",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "v1",
+                            "f_serializedName": "v1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Int16"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "v2",
+                            "f_serializedName": "v2",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Void"
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "U11": {
+            "d_annotations": [],
+            "d_name": "U11",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "v1",
+                            "f_serializedName": "VALUE1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Int16"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "v2",
+                            "f_serializedName": "VALUE2",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Void"
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "U2": {
+            "d_annotations": [],
+            "d_name": "U2",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "v",
+                            "f_serializedName": "v",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Int16"
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "U3": {
+            "d_annotations": [],
+            "d_name": "U3",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_default": 100,
+                            "f_name": "v",
+                            "f_serializedName": "v",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Int16"
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "U4": {
+            "d_annotations": [],
+            "d_name": "U4",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "v",
+                            "f_serializedName": "v",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "S1"
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "U5": {
+            "d_annotations": [],
+            "d_name": "U5",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_default": {
+                                "f": 200
+                            },
+                            "f_name": "v",
+                            "f_serializedName": "v",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "S1"
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "U6": {
+            "d_annotations": [],
+            "d_name": "U6",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "v",
+                            "f_serializedName": "v",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "U3"
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "U7": {
+            "d_annotations": [],
+            "d_name": "U7",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_default": {
+                                "v": 75
+                            },
+                            "f_name": "v",
+                            "f_serializedName": "v",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "U3"
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "U8": {
+            "d_annotations": [],
+            "d_name": "U8",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "v1",
+                            "f_serializedName": "v1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "S1"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "v2",
+                            "f_serializedName": "v2",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Int16"
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "U9": {
+            "d_annotations": [],
+            "d_name": "U9",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "v1",
+                            "f_serializedName": "v1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "T"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "v2",
+                            "f_serializedName": "v2",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Int16"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "v3",
+                            "f_serializedName": "v3",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Void"
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "d_version": null
+        }
+    },
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "test5"
+}

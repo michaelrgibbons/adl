@@ -1,0 +1,179 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [
+        "X1",
+        "Y1",
+        "X2",
+        "Y2"
+    ],
+    "m_decls": {
+        "X1": {
+            "d_annotations": [],
+            "d_name": "X1",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "f1",
+                            "f_serializedName": "f1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Double"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f2",
+                            "f_serializedName": "f2",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Named": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "Y1"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "X2": {
+            "d_annotations": [],
+            "d_name": "X2",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "f1",
+                            "f_serializedName": "f1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Double"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f2",
+                            "f_serializedName": "f2",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "RT_Named": {
+                                                "sn_moduleName": "",
+                                                "sn_name": "Y2"
+                                            }
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "RT_Primitive": "Vector"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "Y1": {
+            "d_annotations": [],
+            "d_name": "Y1",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "f1",
+                            "f_serializedName": "f1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "String"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f2",
+                            "f_serializedName": "f2",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Named": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "X1"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "Y2": {
+            "d_annotations": [],
+            "d_name": "Y2",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "f1",
+                            "f_serializedName": "f1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "String"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f2",
+                            "f_serializedName": "f2",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "RT_Named": {
+                                                "sn_moduleName": "",
+                                                "sn_name": "X2"
+                                            }
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "RT_Primitive": "Vector"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        }
+    },
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "test18"
+}

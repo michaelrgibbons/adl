@@ -1,0 +1,48 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [
+        "Foo"
+    ],
+    "m_decls": {
+        "Foo": {
+            "d_annotations": [],
+            "d_name": "Foo",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "s1",
+                            "f_serializedName": "s1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "String"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "s2",
+                            "f_serializedName": "s2",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "String"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        }
+    },
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "b.foo"
+}

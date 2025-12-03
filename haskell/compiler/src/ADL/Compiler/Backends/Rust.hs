@@ -8,6 +8,7 @@ a rust backend from an ADL file.
 {-# LANGUAGE OverloadedStrings #-}
 module ADL.Compiler.Backends.Rust(
  generate,
+ generateFromRModules,
  RustFlags(..),
  rustScopedName,
  ) where
@@ -60,6 +61,20 @@ generate af rf fileWriter moduleNames = catchAllExceptions  $ do
         return Nothing
   generateModFiles rf fileWriter (catMaybes mms)
   when (rs_includeRuntime rf) (generateRuntime af rf fileWriter)
+
+-- | Generate Rust code from pre-loaded RModules (for roundtrip testing)
+generateFromRModules :: RustFlags -> FileWriter -> [ModuleName] -> RModuleMap -> EIOT ()
+generateFromRModules rf fileWriter moduleNames rmm = catchAllExceptions $ do
+  let ms = filter (\rm -> m_name rm `elem` moduleNames) (M.elems rmm)
+  mms <- for ms $ \m -> do
+    let m' = fullyScopedModule m
+    if generateCode (m_annotations m')
+      then do
+        generateModule rf fileWriter m'
+        return (Just m')
+      else do
+        return Nothing
+  generateModFiles rf fileWriter (catMaybes mms)
 
 generateRuntime :: AdlFlags -> RustFlags -> FileWriter -> EIOT ()
 generateRuntime af rf fileWriter = do

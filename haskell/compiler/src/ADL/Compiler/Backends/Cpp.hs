@@ -1,6 +1,7 @@
 {-# LANGUAGE OverloadedStrings, FlexibleInstances #-}
 module ADL.Compiler.Backends.Cpp(
   generate,
+  generateFromRModules,
   CppFlags(..)
   ) where
 
@@ -1204,6 +1205,20 @@ generate af cf fileWriter moduleNames = catchAllExceptions  $ do
   lc <- buildLoadContext af
   rmm <- loadAndCheckRModules lc moduleNames
   let ms = (if af_generateTransitive af then id else filter (\rm -> m_name rm `elem` moduleNames)) (Map.elems rmm)
+  forM_ ms $ \m0 -> do
+    let m = associateCustomTypes getCustomType (m_name m0) m0
+    checkCustomSerializations m
+    writeModuleFile namespaceGenerator
+                    (incFileGenerator (cf_incFilePrefix cf))
+                    fileGenerator
+                    fileWriter
+                    cf
+                    m
+
+-- | Generate C++ code from pre-loaded RModules (for roundtrip testing)
+generateFromRModules :: CppFlags -> FileWriter -> [ModuleName] -> RModuleMap -> EIOT ()
+generateFromRModules cf fileWriter moduleNames rmm = catchAllExceptions $ do
+  let ms = filter (\rm -> m_name rm `elem` moduleNames) (Map.elems rmm)
   forM_ ms $ \m0 -> do
     let m = associateCustomTypes getCustomType (m_name m0) m0
     checkCustomSerializations m

@@ -1,0 +1,768 @@
+{
+    "annotations": [],
+    "decls": {
+        "Cell": {
+            "annotations": [],
+            "name": "Cell",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "head",
+                            "serializedName": "head",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "T"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "tail",
+                            "serializedName": "tail",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "typeParam": "T"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "List"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "List": {
+            "annotations": [],
+            "name": "List",
+            "type_": {
+                "union_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "null",
+                            "serializedName": "null",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Void"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "cell",
+                            "serializedName": "cell",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "typeParam": "T"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "Cell"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "S": {
+            "annotations": [],
+            "name": "S",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": {
+                                    "v1": "xx"
+                                }
+                            },
+                            "name": "f1",
+                            "serializedName": "f1",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "primitive": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "U9"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": {
+                                    "v2": 100
+                                }
+                            },
+                            "name": "f2",
+                            "serializedName": "f2",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "primitive": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "U9"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": "v3"
+                            },
+                            "name": "f3",
+                            "serializedName": "f3",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "primitive": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "U9"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "S1": {
+            "annotations": [],
+            "name": "S1",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": 100
+                            },
+                            "name": "f",
+                            "serializedName": "f",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Int16"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "S10": {
+            "annotations": [],
+            "name": "S10",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": "v2"
+                            },
+                            "name": "f1",
+                            "serializedName": "f1",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "U10"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": "v2"
+                            },
+                            "name": "f2",
+                            "serializedName": "f2",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "reference": {
+                                                "moduleName": "",
+                                                "name": "U10"
+                                            }
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "primitive": "Nullable"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": {
+                                    "v1": 17
+                                }
+                            },
+                            "name": "f3",
+                            "serializedName": "f3",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "U10"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": {
+                                    "v1": 17
+                                }
+                            },
+                            "name": "f4",
+                            "serializedName": "f4",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "reference": {
+                                                "moduleName": "",
+                                                "name": "U10"
+                                            }
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "primitive": "Nullable"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "S11": {
+            "annotations": [],
+            "name": "S11",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": "VALUE2"
+                            },
+                            "name": "f1",
+                            "serializedName": "f1",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "U11"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": "VALUE2"
+                            },
+                            "name": "f2",
+                            "serializedName": "f2",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "reference": {
+                                                "moduleName": "",
+                                                "name": "U11"
+                                            }
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "primitive": "Nullable"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": {
+                                    "VALUE1": 17
+                                }
+                            },
+                            "name": "f3",
+                            "serializedName": "f3",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "U11"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": {
+                                    "VALUE1": 17
+                                }
+                            },
+                            "name": "f4",
+                            "serializedName": "f4",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "reference": {
+                                                "moduleName": "",
+                                                "name": "U11"
+                                            }
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "primitive": "Nullable"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "U1": {
+            "annotations": [],
+            "name": "U1",
+            "type_": {
+                "union_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "v",
+                            "serializedName": "v",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Void"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "U10": {
+            "annotations": [],
+            "name": "U10",
+            "type_": {
+                "union_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "v1",
+                            "serializedName": "v1",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Int16"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "v2",
+                            "serializedName": "v2",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Void"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "U11": {
+            "annotations": [],
+            "name": "U11",
+            "type_": {
+                "union_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "v1",
+                            "serializedName": "VALUE1",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Int16"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "v2",
+                            "serializedName": "VALUE2",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Void"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "U2": {
+            "annotations": [],
+            "name": "U2",
+            "type_": {
+                "union_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "v",
+                            "serializedName": "v",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Int16"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "U3": {
+            "annotations": [],
+            "name": "U3",
+            "type_": {
+                "union_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": 100
+                            },
+                            "name": "v",
+                            "serializedName": "v",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Int16"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "U4": {
+            "annotations": [],
+            "name": "U4",
+            "type_": {
+                "union_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "v",
+                            "serializedName": "v",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "S1"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "U5": {
+            "annotations": [],
+            "name": "U5",
+            "type_": {
+                "union_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": {
+                                    "f": 200
+                                }
+                            },
+                            "name": "v",
+                            "serializedName": "v",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "S1"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "U6": {
+            "annotations": [],
+            "name": "U6",
+            "type_": {
+                "union_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "v",
+                            "serializedName": "v",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "U3"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "U7": {
+            "annotations": [],
+            "name": "U7",
+            "type_": {
+                "union_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": {
+                                    "v": 75
+                                }
+                            },
+                            "name": "v",
+                            "serializedName": "v",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "U3"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "U8": {
+            "annotations": [],
+            "name": "U8",
+            "type_": {
+                "union_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "v1",
+                            "serializedName": "v1",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "S1"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "v2",
+                            "serializedName": "v2",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Int16"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "U9": {
+            "annotations": [],
+            "name": "U9",
+            "type_": {
+                "union_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "v1",
+                            "serializedName": "v1",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "T"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "v2",
+                            "serializedName": "v2",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Int16"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "v3",
+                            "serializedName": "v3",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Void"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "version": "nothing"
+        }
+    },
+    "imports": [
+        {
+            "moduleName": "sys.annotations"
+        }
+    ],
+    "name": "test5"
+}

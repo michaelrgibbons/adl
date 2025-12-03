@@ -7,6 +7,14 @@
 
 ext/
 
+cache/
+packagedb/
+rsync
+java/runtime/bin/
+java/tests/bin/
+
+
+
 cpp/runtime/Makefile.in
 cpp/runtime/aclocal.m4
 cpp/runtime/autom4te.cache/

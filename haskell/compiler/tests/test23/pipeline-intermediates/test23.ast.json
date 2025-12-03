@@ -1,0 +1,103 @@
+{
+    "annotations": [],
+    "decls": {
+        "S1": {
+            "annotations": [
+                {
+                    "k": {
+                        "moduleName": "",
+                        "name": "X"
+                    },
+                    "v": null
+                },
+                {
+                    "k": {
+                        "moduleName": "sys.annotations",
+                        "name": "Doc"
+                    },
+                    "v": "A docstring\n"
+                }
+            ],
+            "name": "S1",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [
+                                {
+                                    "k": {
+                                        "moduleName": "",
+                                        "name": "X"
+                                    },
+                                    "v": null
+                                },
+                                {
+                                    "k": {
+                                        "moduleName": "sys.annotations",
+                                        "name": "Doc"
+                                    },
+                                    "v": "Another docstring\n"
+                                }
+                            ],
+                            "default": "nothing",
+                            "name": "field",
+                            "serializedName": "field",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "String"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "S2": {
+            "annotations": [
+                {
+                    "k": {
+                        "moduleName": "adlc.config.typescript",
+                        "name": "TypescriptGenerate"
+                    },
+                    "v": false
+                }
+            ],
+            "name": "S2",
+            "type_": {
+                "struct_": {
+                    "fields": [],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "X": {
+            "annotations": [],
+            "name": "X",
+            "type_": {
+                "type_": {
+                    "typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "primitive": "Void"
+                        }
+                    },
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        }
+    },
+    "imports": [
+        {
+            "moduleName": "sys.annotations"
+        },
+        {
+            "moduleName": "adlc.config.typescript"
+        }
+    ],
+    "name": "test23"
+}

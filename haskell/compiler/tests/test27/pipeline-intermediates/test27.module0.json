@@ -1,0 +1,49 @@
+{
+    "m0_annotations": [],
+    "m0_decls": [
+        {
+            "Decl0_Decl": {
+                "d_annotations": [],
+                "d_name": "Message",
+                "d_type": {
+                    "Decl_Struct": {
+                        "s_fields": [
+                            {
+                                "f_annotations": [],
+                                "f_name": "other",
+                                "f_serializedName": "other",
+                                "f_type": {
+                                    "parameters": [],
+                                    "typeRef": {
+                                        "sn_moduleName": "test27a",
+                                        "sn_name": "Message"
+                                    }
+                                }
+                            },
+                            {
+                                "f_annotations": [],
+                                "f_name": "other2",
+                                "f_serializedName": "other2",
+                                "f_type": {
+                                    "parameters": [],
+                                    "typeRef": {
+                                        "sn_moduleName": "test27a",
+                                        "sn_name": "Message2"
+                                    }
+                                }
+                            }
+                        ],
+                        "s_typeParams": []
+                    }
+                },
+                "d_version": null
+            }
+        }
+    ],
+    "m0_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m0_name": "test27"
+}

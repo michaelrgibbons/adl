@@ -1,0 +1,274 @@
+{
+    "annotations": [],
+    "decls": {
+        "Either": {
+            "annotations": [],
+            "name": "Either",
+            "type_": {
+                "union_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "left",
+                            "serializedName": "left",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "T1"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "right",
+                            "serializedName": "right",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "T2"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": [
+                        "T1",
+                        "T2"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "Map": {
+            "annotations": [],
+            "name": "Map",
+            "type_": {
+                "newtype_": {
+                    "default": "nothing",
+                    "typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "typeParam": "K"
+                                        }
+                                    },
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "typeParam": "V"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "MapEntry"
+                                    }
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "primitive": "Vector"
+                        }
+                    },
+                    "typeParams": [
+                        "K",
+                        "V"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "MapEntry": {
+            "annotations": [],
+            "name": "MapEntry",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "key",
+                            "serializedName": "k",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "K"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "value",
+                            "serializedName": "v",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "V"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": [
+                        "K",
+                        "V"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "Maybe": {
+            "annotations": [],
+            "name": "Maybe",
+            "type_": {
+                "union_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "nothing",
+                            "serializedName": "nothing",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Void"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "just",
+                            "serializedName": "just",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "T"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "Pair": {
+            "annotations": [],
+            "name": "Pair",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "v1",
+                            "serializedName": "v1",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "T1"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "v2",
+                            "serializedName": "v2",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "T2"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": [
+                        "T1",
+                        "T2"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "Result": {
+            "annotations": [],
+            "name": "Result",
+            "type_": {
+                "union_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "ok",
+                            "serializedName": "ok",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "T"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "error",
+                            "serializedName": "error",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "E"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": [
+                        "T",
+                        "E"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "Set": {
+            "annotations": [],
+            "name": "Set",
+            "type_": {
+                "newtype_": {
+                    "default": "nothing",
+                    "typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "T"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "primitive": "Vector"
+                        }
+                    },
+                    "typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "version": "nothing"
+        }
+    },
+    "imports": [
+        {
+            "moduleName": "sys.annotations"
+        }
+    ],
+    "name": "sys.types"
+}

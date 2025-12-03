@@ -1,0 +1,130 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [
+        "switch",
+        "unsigned",
+        "Factory"
+    ],
+    "m_decls": {
+        "Factory": {
+            "d_annotations": [],
+            "d_name": "Factory",
+            "d_type": {
+                "Decl_Newtype": {
+                    "n_default": null,
+                    "n_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "String"
+                        }
+                    },
+                    "n_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "switch": {
+            "d_annotations": [],
+            "d_name": "switch",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "double",
+                            "f_serializedName": "double",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Double"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "int",
+                            "f_serializedName": "int",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Int32"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "string",
+                            "f_serializedName": "string",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "String"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "for",
+                            "f_serializedName": "for",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Bool"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "Objects",
+                            "f_serializedName": "Objects",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "String"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "unsigned": {
+            "d_annotations": [],
+            "d_name": "unsigned",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "null",
+                            "f_serializedName": "null",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Void"
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": []
+                }
+            },
+            "d_version": null
+        }
+    },
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "test14"
+}

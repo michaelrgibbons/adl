@@ -1,0 +1,271 @@
+{
+    "annotations": [],
+    "decls": {
+        "CrudReqs": {
+            "annotations": [],
+            "name": "CrudReqs",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "create",
+                            "serializedName": "create",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "typeParam": "T"
+                                        }
+                                    },
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "primitive": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "PostReq"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "read",
+                            "serializedName": "read",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "primitive": "String"
+                                        }
+                                    },
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "typeParam": "T"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "PostReq"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "PostReq": {
+            "annotations": [],
+            "name": "PostReq",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "path",
+                            "serializedName": "path",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "String"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": null
+                            },
+                            "name": "reqBodyType",
+                            "serializedName": "reqBodyType",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "typeParam": "I"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "primitive": "TypeToken"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": null
+                            },
+                            "name": "respType",
+                            "serializedName": "respType",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "typeParam": "O"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "primitive": "TypeToken"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": [
+                        "I",
+                        "O"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "Service": {
+            "annotations": [],
+            "name": "Service",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": {
+                                    "path": "/hello"
+                                }
+                            },
+                            "name": "hello",
+                            "serializedName": "hello",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "primitive": "String"
+                                        }
+                                    },
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "primitive": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "PostReq"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": {
+                                    "path": "/farewell"
+                                }
+                            },
+                            "name": "farewell",
+                            "serializedName": "farewell",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [
+                                            {
+                                                "parameters": [],
+                                                "typeRef": {
+                                                    "primitive": "String"
+                                                }
+                                            }
+                                        ],
+                                        "typeRef": {
+                                            "primitive": "Nullable"
+                                        }
+                                    },
+                                    {
+                                        "parameters": [
+                                            {
+                                                "parameters": [],
+                                                "typeRef": {
+                                                    "primitive": "String"
+                                                }
+                                            }
+                                        ],
+                                        "typeRef": {
+                                            "primitive": "Nullable"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "PostReq"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": {
+                                    "create": {
+                                        "path": "/blobs/create"
+                                    },
+                                    "read": {
+                                        "path": "/blobs/read"
+                                    }
+                                }
+                            },
+                            "name": "blobs",
+                            "serializedName": "blobs",
+                            "typeExpr": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "primitive": "Json"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "CrudReqs"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        }
+    },
+    "imports": [
+        {
+            "moduleName": "sys.annotations"
+        }
+    ],
+    "name": "test24"
+}

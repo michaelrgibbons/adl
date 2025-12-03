@@ -1,0 +1,25 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [
+        "X"
+    ],
+    "m_decls": {
+        "X": {
+            "d_annotations": [],
+            "d_name": "X",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": 3
+        }
+    },
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "Test"
+}

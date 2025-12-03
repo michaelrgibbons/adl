@@ -1,0 +1,457 @@
+{
+    "annotations": [],
+    "decls": {
+        "Int1": {
+            "annotations": [],
+            "name": "Int1",
+            "type_": {
+                "type_": {
+                    "typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "primitive": "Int64"
+                        }
+                    },
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "Int2": {
+            "annotations": [],
+            "name": "Int2",
+            "type_": {
+                "newtype_": {
+                    "default": "nothing",
+                    "typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "primitive": "Int64"
+                        }
+                    },
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "Int3": {
+            "annotations": [],
+            "name": "Int3",
+            "type_": {
+                "newtype_": {
+                    "default": {
+                        "just": 42
+                    },
+                    "typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "primitive": "Int64"
+                        }
+                    },
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "Int4": {
+            "annotations": [],
+            "name": "Int4",
+            "type_": {
+                "type_": {
+                    "typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "primitive": "Int64"
+                        }
+                    },
+                    "typeParams": [
+                        "X"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "Int5": {
+            "annotations": [],
+            "name": "Int5",
+            "type_": {
+                "newtype_": {
+                    "default": "nothing",
+                    "typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "primitive": "Int64"
+                        }
+                    },
+                    "typeParams": [
+                        "X"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "Int6": {
+            "annotations": [],
+            "name": "Int6",
+            "type_": {
+                "newtype_": {
+                    "default": {
+                        "just": 43
+                    },
+                    "typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "primitive": "Int64"
+                        }
+                    },
+                    "typeParams": [
+                        "X"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "IntPoint1": {
+            "annotations": [],
+            "name": "IntPoint1",
+            "type_": {
+                "type_": {
+                    "typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Int64"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "reference": {
+                                "moduleName": "",
+                                "name": "Point"
+                            }
+                        }
+                    },
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "IntPoint1A": {
+            "annotations": [],
+            "name": "IntPoint1A",
+            "type_": {
+                "type_": {
+                    "typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "reference": {
+                                "moduleName": "",
+                                "name": "IntPoint1"
+                            }
+                        }
+                    },
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "IntPoint2": {
+            "annotations": [],
+            "name": "IntPoint2",
+            "type_": {
+                "newtype_": {
+                    "default": "nothing",
+                    "typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Int64"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "reference": {
+                                "moduleName": "",
+                                "name": "Point"
+                            }
+                        }
+                    },
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "IntPoint3": {
+            "annotations": [],
+            "name": "IntPoint3",
+            "type_": {
+                "newtype_": {
+                    "default": {
+                        "just": {
+                            "x": 5,
+                            "y": 27
+                        }
+                    },
+                    "typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Int64"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "reference": {
+                                "moduleName": "",
+                                "name": "Point"
+                            }
+                        }
+                    },
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "Point": {
+            "annotations": [],
+            "name": "Point",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "x",
+                            "serializedName": "x",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "T"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "y",
+                            "serializedName": "y",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "T"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "Point1": {
+            "annotations": [],
+            "name": "Point1",
+            "type_": {
+                "type_": {
+                    "typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "X"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "reference": {
+                                "moduleName": "",
+                                "name": "Point"
+                            }
+                        }
+                    },
+                    "typeParams": [
+                        "X"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "Point2": {
+            "annotations": [],
+            "name": "Point2",
+            "type_": {
+                "newtype_": {
+                    "default": "nothing",
+                    "typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "X"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "reference": {
+                                "moduleName": "",
+                                "name": "Point"
+                            }
+                        }
+                    },
+                    "typeParams": [
+                        "X"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "S": {
+            "annotations": [],
+            "name": "S",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "f1",
+                            "serializedName": "f1",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "reference": {
+                                        "moduleName": "",
+                                        "name": "IntPoint1A"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "String1": {
+            "annotations": [],
+            "name": "String1",
+            "type_": {
+                "type_": {
+                    "typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "primitive": "String"
+                        }
+                    },
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "String2": {
+            "annotations": [],
+            "name": "String2",
+            "type_": {
+                "newtype_": {
+                    "default": "nothing",
+                    "typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "primitive": "String"
+                        }
+                    },
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "String3": {
+            "annotations": [],
+            "name": "String3",
+            "type_": {
+                "newtype_": {
+                    "default": {
+                        "just": "hello"
+                    },
+                    "typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "primitive": "String"
+                        }
+                    },
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "String4": {
+            "annotations": [],
+            "name": "String4",
+            "type_": {
+                "type_": {
+                    "typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "primitive": "String"
+                        }
+                    },
+                    "typeParams": [
+                        "X"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "String5": {
+            "annotations": [],
+            "name": "String5",
+            "type_": {
+                "newtype_": {
+                    "default": "nothing",
+                    "typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "primitive": "String"
+                        }
+                    },
+                    "typeParams": [
+                        "X"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "String6": {
+            "annotations": [],
+            "name": "String6",
+            "type_": {
+                "newtype_": {
+                    "default": {
+                        "just": "goodbye"
+                    },
+                    "typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "primitive": "String"
+                        }
+                    },
+                    "typeParams": [
+                        "X"
+                    ]
+                }
+            },
+            "version": "nothing"
+        }
+    },
+    "imports": [
+        {
+            "moduleName": "sys.annotations"
+        }
+    ],
+    "name": "test7"
+}

@@ -1,0 +1,61 @@
+{
+    "m0_annotations": [],
+    "m0_decls": [
+        {
+            "Decl0_Decl": {
+                "d_annotations": [],
+                "d_name": "S",
+                "d_type": {
+                    "Decl_Struct": {
+                        "s_fields": [
+                            {
+                                "f_annotations": [],
+                                "f_name": "s1",
+                                "f_serializedName": "s1",
+                                "f_type": {
+                                    "parameters": [],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "Foo"
+                                    }
+                                }
+                            },
+                            {
+                                "f_annotations": [],
+                                "f_name": "s2",
+                                "f_serializedName": "s2",
+                                "f_type": {
+                                    "parameters": [],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "Bar"
+                                    }
+                                }
+                            }
+                        ],
+                        "s_typeParams": []
+                    }
+                },
+                "d_version": null
+            }
+        }
+    ],
+    "m0_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        },
+        {
+            "Import_ScopedName": {
+                "sn_moduleName": "b.foo",
+                "sn_name": "Foo"
+            }
+        },
+        {
+            "Import_ScopedName": {
+                "sn_moduleName": "b.bar",
+                "sn_name": "Bar"
+            }
+        }
+    ],
+    "m0_name": "a.test"
+}

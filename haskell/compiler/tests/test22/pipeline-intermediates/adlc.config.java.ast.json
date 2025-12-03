@@ -1,0 +1,131 @@
+{
+    "annotations": [],
+    "decls": {
+        "JavaCustomType": {
+            "annotations": [
+                {
+                    "k": {
+                        "moduleName": "sys.annotations",
+                        "name": "Doc"
+                    },
+                    "v": "ADL declaration annotation to specify that a custom type\nshould be used\n"
+                }
+            ],
+            "name": "JavaCustomType",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "javaname",
+                            "serializedName": "javaname",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "String"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": ""
+                            },
+                            "name": "ctorjavaname",
+                            "serializedName": "ctorjavaname",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "String"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "helpers",
+                            "serializedName": "helpers",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "String"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": {
+                                "just": false
+                            },
+                            "name": "generateType",
+                            "serializedName": "generateType",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Bool"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "JavaGenerate": {
+            "annotations": [
+                {
+                    "k": {
+                        "moduleName": "sys.annotations",
+                        "name": "Doc"
+                    },
+                    "v": "ADL module or declaration annotation to control\nwhether code is actually generated.\n"
+                }
+            ],
+            "name": "JavaGenerate",
+            "type_": {
+                "type_": {
+                    "typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "primitive": "Bool"
+                        }
+                    },
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "JavaPackage": {
+            "annotations": [
+                {
+                    "k": {
+                        "moduleName": "sys.annotations",
+                        "name": "Doc"
+                    },
+                    "v": "ADL module annotation to specify a target java package.\n"
+                }
+            ],
+            "name": "JavaPackage",
+            "type_": {
+                "type_": {
+                    "typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "primitive": "String"
+                        }
+                    },
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        }
+    },
+    "imports": [
+        {
+            "moduleName": "sys.annotations"
+        }
+    ],
+    "name": "adlc.config.java"
+}

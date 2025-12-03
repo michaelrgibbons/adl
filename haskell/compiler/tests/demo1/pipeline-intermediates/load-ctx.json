@@ -1,0 +1,27 @@
+{
+    "mergeExtensions": [
+        ".ann"
+    ],
+    "moduleResolutions": [
+        {
+            "candidatesChecked": [
+                {
+                    "exists": true,
+                    "path": "demo1/input/picture.adl"
+                }
+            ],
+            "mergeFiles": [],
+            "moduleName": "picture",
+            "resolvedPath": "demo1/input/picture.adl"
+        }
+    ],
+    "packages": [],
+    "resolvedPaths": [
+        "../../../haskell/compiler/lib/adl",
+        "demo1/input"
+    ],
+    "searchPaths": [
+        "../../../haskell/compiler/lib/adl",
+        "demo1/input"
+    ]
+}

@@ -1,0 +1,48 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [
+        "Bar"
+    ],
+    "m_decls": {
+        "Bar": {
+            "d_annotations": [],
+            "d_name": "Bar",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "i1",
+                            "f_serializedName": "i1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Int32"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "i2",
+                            "f_serializedName": "i2",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Int32"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        }
+    },
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "b.bar"
+}

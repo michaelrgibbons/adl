@@ -1,0 +1,65 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [
+        "AStruct",
+        "BStruct"
+    ],
+    "m_decls": {
+        "AStruct": {
+            "d_annotations": [],
+            "d_name": "AStruct",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_default": {},
+                            "f_name": "b",
+                            "f_serializedName": "b",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "BStruct"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "BStruct": {
+            "d_annotations": [],
+            "d_name": "BStruct",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_default": "abc $10",
+                            "f_name": "foo",
+                            "f_serializedName": "foo",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "String"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        }
+    },
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "test30"
+}

@@ -1,0 +1,29 @@
+{
+    "mergeExtensions": [
+        ".ann"
+    ],
+    "moduleResolutions": [
+        {
+            "candidatesChecked": [
+                {
+                    "exists": true,
+                    "path": "test21/input/test.adl"
+                }
+            ],
+            "mergeFiles": [
+                "test21/input/test.ann"
+            ],
+            "moduleName": "test",
+            "resolvedPath": "test21/input/test.adl"
+        }
+    ],
+    "packages": [],
+    "resolvedPaths": [
+        "../../../haskell/compiler/lib/adl",
+        "test21/input"
+    ],
+    "searchPaths": [
+        "../../../haskell/compiler/lib/adl",
+        "test21/input"
+    ]
+}

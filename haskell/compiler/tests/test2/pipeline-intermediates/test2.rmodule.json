@@ -1,0 +1,349 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "Tree",
+        "IntTree"
+    ],
+    "m_decls": {
+        "IntTree": {
+            "d_annotations": [],
+            "d_name": "IntTree",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Int32"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "RT_Named": {
+                                "sn_moduleName": "",
+                                "sn_name": "Tree"
+                            }
+                        }
+                    },
+                    "t_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "S0": {
+            "d_annotations": [
+                {
+                    "key": {
+                        "sn_moduleName": "sys.annotations",
+                        "sn_name": "Doc"
+                    },
+                    "value": "An empty structure."
+                }
+            ],
+            "d_name": "S0",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "S1": {
+            "d_annotations": [
+                {
+                    "key": {
+                        "sn_moduleName": "sys.annotations",
+                        "sn_name": "Doc"
+                    },
+                    "value": "A structure containing primitives.\n\nIt has two fields: an integer x and a String y.\n"
+                }
+            ],
+            "d_name": "S1",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "x",
+                            "f_serializedName": "x",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Int32"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "y",
+                            "f_serializedName": "y",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "String"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "S2": {
+            "d_annotations": [
+                {
+                    "key": {
+                        "sn_moduleName": "sys.annotations",
+                        "sn_name": "Doc"
+                    },
+                    "value": "A structure containing a vector."
+                }
+            ],
+            "d_name": "S2",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "f1",
+                            "f_serializedName": "f1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "String"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f2",
+                            "f_serializedName": "f2",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Double"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f3",
+                            "f_serializedName": "f3",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "RT_Primitive": "Int32"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "RT_Primitive": "Vector"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "S3": {
+            "d_annotations": [
+                {
+                    "key": {
+                        "sn_moduleName": "sys.annotations",
+                        "sn_name": "Doc"
+                    },
+                    "value": "A generic structure."
+                }
+            ],
+            "d_name": "S3",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "f1",
+                            "f_serializedName": "f1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "String"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f2",
+                            "f_serializedName": "f2",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Double"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f3",
+                            "f_serializedName": "f3",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Param": "T"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f4",
+                            "f_serializedName": "f4",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "RT_Param": "T"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "RT_Primitive": "Vector"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "S4": {
+            "d_annotations": [],
+            "d_name": "S4",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "f1",
+                            "f_serializedName": "f1",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "RT_Primitive": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "RT_Named": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "S3"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f2",
+                            "f_serializedName": "f2",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "RT_Param": "T"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "RT_Named": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "S3"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "Tree": {
+            "d_annotations": [],
+            "d_name": "Tree",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "value",
+                            "f_serializedName": "value",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Param": "T"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "children",
+                            "f_serializedName": "children",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [
+                                            {
+                                                "parameters": [],
+                                                "typeRef": {
+                                                    "RT_Param": "T"
+                                                }
+                                            }
+                                        ],
+                                        "typeRef": {
+                                            "RT_Named": {
+                                                "sn_moduleName": "",
+                                                "sn_name": "Tree"
+                                            }
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "RT_Primitive": "Vector"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "d_version": null
+        }
+    },
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "test2"
+}

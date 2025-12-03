@@ -1,0 +1,123 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [
+        "Role",
+        "Person"
+    ],
+    "m_decls": {
+        "Person": {
+            "d_annotations": [],
+            "d_name": "Person",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "firstName",
+                            "f_serializedName": "fn",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "String"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "lastName",
+                            "f_serializedName": "ln",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "String"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "age",
+                            "f_serializedName": "age",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Int16"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "role",
+                            "f_serializedName": "role",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Role"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "Role": {
+            "d_annotations": [],
+            "d_name": "Role",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "underling",
+                            "f_serializedName": "u",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Void"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "boss",
+                            "f_serializedName": "b",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Void"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "superBoss",
+                            "f_serializedName": "sb",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Void"
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": []
+                }
+            },
+            "d_version": null
+        }
+    },
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "test20"
+}

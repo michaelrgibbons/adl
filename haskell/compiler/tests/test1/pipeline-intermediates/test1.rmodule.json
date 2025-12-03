@@ -1,0 +1,11 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [],
+    "m_decls": {},
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "test1"
+}

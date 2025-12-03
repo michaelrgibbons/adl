@@ -1,0 +1,39 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [
+        "TypescriptGenerate"
+    ],
+    "m_decls": {
+        "TypescriptGenerate": {
+            "d_annotations": [
+                {
+                    "key": {
+                        "sn_moduleName": "",
+                        "sn_name": "Doc"
+                    },
+                    "value": "ADL module or declaration annotation to control\nwhether code is actually generated.\n"
+                }
+            ],
+            "d_name": "TypescriptGenerate",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "Bool"
+                        }
+                    },
+                    "t_typeParams": []
+                }
+            },
+            "d_version": null
+        }
+    },
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "adlc.config.typescript"
+}

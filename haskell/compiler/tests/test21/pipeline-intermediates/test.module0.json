@@ -1,0 +1,236 @@
+{
+    "m0_annotations": [
+        {
+            "key": {
+                "sn_moduleName": "",
+                "sn_name": "Ann1"
+            },
+            "value": 100
+        }
+    ],
+    "m0_decls": [
+        {
+            "Decl0_Annotation": {
+                "a0_annotationName": {
+                    "sn_moduleName": "",
+                    "sn_name": "Ann2"
+                },
+                "a0_target": "ATModule",
+                "a0_value": "module stuff"
+            }
+        },
+        {
+            "Decl0_Annotation": {
+                "a0_annotationName": {
+                    "sn_moduleName": "",
+                    "sn_name": "Ann3"
+                },
+                "a0_target": {
+                    "ATField": {
+                        "decl": "MyStruct",
+                        "field": "name"
+                    }
+                },
+                "a0_value": {
+                    "f1": "a",
+                    "f2": "b"
+                }
+            }
+        },
+        {
+            "Decl0_Decl": {
+                "d_annotations": [],
+                "d_name": "Ann1",
+                "d_type": {
+                    "Decl_Typedef": {
+                        "t_typeExpr": {
+                            "parameters": [],
+                            "typeRef": {
+                                "sn_moduleName": "",
+                                "sn_name": "Int32"
+                            }
+                        },
+                        "t_typeParams": []
+                    }
+                },
+                "d_version": null
+            }
+        },
+        {
+            "Decl0_Decl": {
+                "d_annotations": [],
+                "d_name": "Ann2",
+                "d_type": {
+                    "Decl_Typedef": {
+                        "t_typeExpr": {
+                            "parameters": [],
+                            "typeRef": {
+                                "sn_moduleName": "",
+                                "sn_name": "String"
+                            }
+                        },
+                        "t_typeParams": []
+                    }
+                },
+                "d_version": null
+            }
+        },
+        {
+            "Decl0_Decl": {
+                "d_annotations": [],
+                "d_name": "Ann3",
+                "d_type": {
+                    "Decl_Struct": {
+                        "s_fields": [
+                            {
+                                "f_annotations": [],
+                                "f_name": "f1",
+                                "f_serializedName": "f1",
+                                "f_type": {
+                                    "parameters": [],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "String"
+                                    }
+                                }
+                            },
+                            {
+                                "f_annotations": [],
+                                "f_name": "f2",
+                                "f_serializedName": "f2",
+                                "f_type": {
+                                    "parameters": [],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "String"
+                                    }
+                                }
+                            }
+                        ],
+                        "s_typeParams": []
+                    }
+                },
+                "d_version": null
+            }
+        },
+        {
+            "Decl0_Decl": {
+                "d_annotations": [],
+                "d_name": "Ann4",
+                "d_type": {
+                    "Decl_Typedef": {
+                        "t_typeExpr": {
+                            "parameters": [],
+                            "typeRef": {
+                                "sn_moduleName": "",
+                                "sn_name": "Void"
+                            }
+                        },
+                        "t_typeParams": []
+                    }
+                },
+                "d_version": null
+            }
+        },
+        {
+            "Decl0_Decl": {
+                "d_annotations": [
+                    {
+                        "key": {
+                            "sn_moduleName": "",
+                            "sn_name": "Ann2"
+                        },
+                        "value": "asdfa"
+                    }
+                ],
+                "d_name": "MyStruct",
+                "d_type": {
+                    "Decl_Struct": {
+                        "s_fields": [
+                            {
+                                "f_annotations": [
+                                    {
+                                        "key": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "Doc"
+                                        },
+                                        "value": "The X coordinate\n"
+                                    }
+                                ],
+                                "f_name": "x",
+                                "f_serializedName": "x",
+                                "f_type": {
+                                    "parameters": [],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "Int32"
+                                    }
+                                }
+                            },
+                            {
+                                "f_annotations": [
+                                    {
+                                        "key": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "Doc"
+                                        },
+                                        "value": "The Y coordinate\n"
+                                    }
+                                ],
+                                "f_name": "y",
+                                "f_serializedName": "y",
+                                "f_type": {
+                                    "parameters": [],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "Int32"
+                                    }
+                                }
+                            },
+                            {
+                                "f_annotations": [
+                                    {
+                                        "key": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "Ann4"
+                                        },
+                                        "value": null
+                                    }
+                                ],
+                                "f_name": "name",
+                                "f_serializedName": "name",
+                                "f_type": {
+                                    "parameters": [],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "String"
+                                    }
+                                }
+                            }
+                        ],
+                        "s_typeParams": []
+                    }
+                },
+                "d_version": null
+            }
+        },
+        {
+            "Decl0_Annotation": {
+                "a0_annotationName": {
+                    "sn_moduleName": "",
+                    "sn_name": "Ann1"
+                },
+                "a0_target": {
+                    "ATDecl": "MyStruct"
+                },
+                "a0_value": 42
+            }
+        }
+    ],
+    "m0_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m0_name": "test"
+}

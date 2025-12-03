@@ -1,0 +1,471 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [
+        "Point",
+        "Int1",
+        "Int2",
+        "Int3",
+        "Int4",
+        "Int5",
+        "Int6",
+        "String1",
+        "String2",
+        "String3",
+        "String4",
+        "String5",
+        "String6",
+        "IntPoint1",
+        "IntPoint2",
+        "IntPoint3",
+        "Point1",
+        "Point2",
+        "IntPoint1A",
+        "S"
+    ],
+    "m_decls": {
+        "Int1": {
+            "d_annotations": [],
+            "d_name": "Int1",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "Int64"
+                        }
+                    },
+                    "t_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "Int2": {
+            "d_annotations": [],
+            "d_name": "Int2",
+            "d_type": {
+                "Decl_Newtype": {
+                    "n_default": null,
+                    "n_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "Int64"
+                        }
+                    },
+                    "n_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "Int3": {
+            "d_annotations": [],
+            "d_name": "Int3",
+            "d_type": {
+                "Decl_Newtype": {
+                    "n_default": 42,
+                    "n_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "Int64"
+                        }
+                    },
+                    "n_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "Int4": {
+            "d_annotations": [],
+            "d_name": "Int4",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "Int64"
+                        }
+                    },
+                    "t_typeParams": [
+                        "X"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "Int5": {
+            "d_annotations": [],
+            "d_name": "Int5",
+            "d_type": {
+                "Decl_Newtype": {
+                    "n_default": null,
+                    "n_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "Int64"
+                        }
+                    },
+                    "n_typeParams": [
+                        "X"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "Int6": {
+            "d_annotations": [],
+            "d_name": "Int6",
+            "d_type": {
+                "Decl_Newtype": {
+                    "n_default": 43,
+                    "n_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "Int64"
+                        }
+                    },
+                    "n_typeParams": [
+                        "X"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "IntPoint1": {
+            "d_annotations": [],
+            "d_name": "IntPoint1",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Int64"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "Point"
+                        }
+                    },
+                    "t_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "IntPoint1A": {
+            "d_annotations": [],
+            "d_name": "IntPoint1A",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "IntPoint1"
+                        }
+                    },
+                    "t_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "IntPoint2": {
+            "d_annotations": [],
+            "d_name": "IntPoint2",
+            "d_type": {
+                "Decl_Newtype": {
+                    "n_default": null,
+                    "n_typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Int64"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "Point"
+                        }
+                    },
+                    "n_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "IntPoint3": {
+            "d_annotations": [],
+            "d_name": "IntPoint3",
+            "d_type": {
+                "Decl_Newtype": {
+                    "n_default": {
+                        "x": 5,
+                        "y": 27
+                    },
+                    "n_typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Int64"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "Point"
+                        }
+                    },
+                    "n_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "Point": {
+            "d_annotations": [],
+            "d_name": "Point",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "x",
+                            "f_serializedName": "x",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "T"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "y",
+                            "f_serializedName": "y",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "T"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "Point1": {
+            "d_annotations": [],
+            "d_name": "Point1",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "X"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "Point"
+                        }
+                    },
+                    "t_typeParams": [
+                        "X"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "Point2": {
+            "d_annotations": [],
+            "d_name": "Point2",
+            "d_type": {
+                "Decl_Newtype": {
+                    "n_default": null,
+                    "n_typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "X"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "Point"
+                        }
+                    },
+                    "n_typeParams": [
+                        "X"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "S": {
+            "d_annotations": [],
+            "d_name": "S",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "f1",
+                            "f_serializedName": "f1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "IntPoint1A"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "String1": {
+            "d_annotations": [],
+            "d_name": "String1",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "String"
+                        }
+                    },
+                    "t_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "String2": {
+            "d_annotations": [],
+            "d_name": "String2",
+            "d_type": {
+                "Decl_Newtype": {
+                    "n_default": null,
+                    "n_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "String"
+                        }
+                    },
+                    "n_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "String3": {
+            "d_annotations": [],
+            "d_name": "String3",
+            "d_type": {
+                "Decl_Newtype": {
+                    "n_default": "hello",
+                    "n_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "String"
+                        }
+                    },
+                    "n_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "String4": {
+            "d_annotations": [],
+            "d_name": "String4",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "String"
+                        }
+                    },
+                    "t_typeParams": [
+                        "X"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "String5": {
+            "d_annotations": [],
+            "d_name": "String5",
+            "d_type": {
+                "Decl_Newtype": {
+                    "n_default": null,
+                    "n_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "String"
+                        }
+                    },
+                    "n_typeParams": [
+                        "X"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "String6": {
+            "d_annotations": [],
+            "d_name": "String6",
+            "d_type": {
+                "Decl_Newtype": {
+                    "n_default": "goodbye",
+                    "n_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "String"
+                        }
+                    },
+                    "n_typeParams": [
+                        "X"
+                    ]
+                }
+            },
+            "d_version": null
+        }
+    },
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "test7"
+}

@@ -1,0 +1,24 @@
+{
+    "annotations": [],
+    "decls": {
+        "X": {
+            "annotations": [],
+            "name": "X",
+            "type_": {
+                "struct_": {
+                    "fields": [],
+                    "typeParams": []
+                }
+            },
+            "version": {
+                "just": 3
+            }
+        }
+    },
+    "imports": [
+        {
+            "moduleName": "sys.annotations"
+        }
+    ],
+    "name": "Test"
+}

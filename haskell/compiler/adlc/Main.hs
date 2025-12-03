@@ -90,12 +90,32 @@ runAst args = do
     header = "Usage: adlc ast [OPTION...] <module>..."
 
     flags0 libDir = A.AstFlags {
-      A.astf_combinedModuleFile = Nothing
+      A.astf_combinedModuleFile = Nothing,
+      A.astf_stage = A.Stage_Resolved
     }
 
     mkOptDescs libDir =
       standardOptions <> [
         astCombinedOutputFile (\f -> updateBackendFlags (\astf -> astf{A.astf_combinedModuleFile=Just f}))
+      ]
+
+-- | Generate pipeline intermediates for debugging/validation
+runPipelineIntermediates args0 =
+  case getOpt Permute optDescs args0 of
+    (opts, files, []) -> do
+      libDir <- liftIO $ getLibDir
+      let af = stdAdlFlags libDir []
+      let flags = buildFlags af () opts
+      let outputDir = oa_outputPath (f_output flags)
+      A.generatePipelineIntermediates (f_adl flags) outputDir files
+    (_, _, errs) -> eioError (T.pack (concat errs ++ usageInfo header optDescs))
+  where
+    header = "Usage: adlc pipeline-intermediates [OPTION...] <file>..."
+    optDescs =
+      [ searchDirOption addToSearchPath
+      , outputDirOption setOutputDir
+      , mergeFileExtensionOption addToMergeFileExtensions
+      , verboseOption setVerbose
       ]
 
 
@@ -338,6 +358,7 @@ runShow args0 =
 usage = T.intercalate "\n"
   [ "Usage: adlc verify [OPTION..] <module>..."
   , "       adlc ast [OPTION..] <module>..."
+  , "       adlc pipeline-intermediates [OPTION..] <file>..."
   , "       adlc haskell [OPTION..] <module>..."
   , "       adlc cpp [OPTION..] <module>..."
   , "       adlc java [OPTION..] <module>..."
@@ -354,6 +375,7 @@ main = do
     ("verify":args) -> runVerify args
     ("haskell":args) -> runHaskell args
     ("ast":args) -> runAst args
+    ("pipeline-intermediates":args) -> runPipelineIntermediates args
     ("cpp":args) -> runCpp args
     ("java":args) -> runJava args
     ("javascript":args) -> runJavascript args

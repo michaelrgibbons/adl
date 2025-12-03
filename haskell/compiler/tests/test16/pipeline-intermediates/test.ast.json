@@ -1,0 +1,37 @@
+{
+    "annotations": [],
+    "decls": {
+        "X": {
+            "annotations": [],
+            "name": "X",
+            "type_": {
+                "newtype_": {
+                    "default": "nothing",
+                    "typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "reference": {
+                                "moduleName": "test2",
+                                "name": "A"
+                            }
+                        }
+                    },
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        }
+    },
+    "imports": [
+        {
+            "moduleName": "sys.annotations"
+        },
+        {
+            "scopedName": {
+                "moduleName": "test2",
+                "name": "A"
+            }
+        }
+    ],
+    "name": "test"
+}

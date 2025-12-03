@@ -1,0 +1,38 @@
+{
+    "mergeExtensions": [
+        ".ann"
+    ],
+    "moduleResolutions": [
+        {
+            "candidatesChecked": [
+                {
+                    "exists": true,
+                    "path": "test27/input/test27.adl"
+                }
+            ],
+            "mergeFiles": [],
+            "moduleName": "test27",
+            "resolvedPath": "test27/input/test27.adl"
+        },
+        {
+            "candidatesChecked": [
+                {
+                    "exists": true,
+                    "path": "test27/input/test27a.adl"
+                }
+            ],
+            "mergeFiles": [],
+            "moduleName": "test27a",
+            "resolvedPath": "test27/input/test27a.adl"
+        }
+    ],
+    "packages": [],
+    "resolvedPaths": [
+        "../../../haskell/compiler/lib/adl",
+        "test27/input"
+    ],
+    "searchPaths": [
+        "../../../haskell/compiler/lib/adl",
+        "test27/input"
+    ]
+}

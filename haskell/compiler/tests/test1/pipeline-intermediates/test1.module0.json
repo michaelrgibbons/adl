@@ -1,0 +1,10 @@
+{
+    "m0_annotations": [],
+    "m0_decls": [],
+    "m0_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m0_name": "test1"
+}

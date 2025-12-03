@@ -1,0 +1,161 @@
+{
+    "annotations": [],
+    "decls": {
+        "A": {
+            "annotations": [
+                {
+                    "k": {
+                        "moduleName": "sys.annotations",
+                        "name": "Doc"
+                    },
+                    "v": "A monomorphic struct\n"
+                }
+            ],
+            "name": "A",
+            "type_": {
+                "struct_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "x",
+                            "serializedName": "x",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Int32"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "v",
+                            "serializedName": "v",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "String"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "B": {
+            "annotations": [
+                {
+                    "k": {
+                        "moduleName": "sys.annotations",
+                        "name": "Doc"
+                    },
+                    "v": "A polymorphic union\n"
+                }
+            ],
+            "name": "B",
+            "type_": {
+                "union_": {
+                    "fields": [
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "x",
+                            "serializedName": "x",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "typeParam": "T"
+                                }
+                            }
+                        },
+                        {
+                            "annotations": [],
+                            "default": "nothing",
+                            "name": "v",
+                            "serializedName": "v",
+                            "typeExpr": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "String"
+                                }
+                            }
+                        }
+                    ],
+                    "typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "version": "nothing"
+        },
+        "X": {
+            "annotations": [],
+            "name": "X",
+            "type_": {
+                "type_": {
+                    "typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "primitive": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "primitive": "Vector"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "reference": {
+                                "moduleName": "",
+                                "name": "B"
+                            }
+                        }
+                    },
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        },
+        "Y": {
+            "annotations": [],
+            "name": "Y",
+            "type_": {
+                "newtype_": {
+                    "default": "nothing",
+                    "typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "primitive": "Float"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "reference": {
+                                "moduleName": "",
+                                "name": "B"
+                            }
+                        }
+                    },
+                    "typeParams": []
+                }
+            },
+            "version": "nothing"
+        }
+    },
+    "imports": [
+        {
+            "moduleName": "sys.annotations"
+        }
+    ],
+    "name": "test"
+}

@@ -1,0 +1,145 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [
+        "HttpGet",
+        "DbRow",
+        "AdminApiRequests",
+        "Holder"
+    ],
+    "m_decls": {
+        "AdminApiRequests": {
+            "d_annotations": [],
+            "d_name": "AdminApiRequests",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_default": {
+                                "path": "/admin/query"
+                            },
+                            "f_name": "query",
+                            "f_serializedName": "query",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "DbRow"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "HttpGet"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "DbRow": {
+            "d_annotations": [],
+            "d_name": "DbRow",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "Json"
+                        }
+                    },
+                    "t_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "Holder": {
+            "d_annotations": [],
+            "d_name": "Holder",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_default": {
+                                "query": {
+                                    "path": "/admin/query"
+                                }
+                            },
+                            "f_name": "admin",
+                            "f_serializedName": "admin",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "AdminApiRequests"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "HttpGet": {
+            "d_annotations": [],
+            "d_name": "HttpGet",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "path",
+                            "f_serializedName": "path",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "String"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_default": null,
+                            "f_name": "otype",
+                            "f_serializedName": "otype",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "O"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "TypeToken"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": [
+                        "O"
+                    ]
+                }
+            },
+            "d_version": null
+        }
+    },
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "admin"
+}

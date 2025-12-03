@@ -1,0 +1,209 @@
+{
+    "m_annotations": [
+        {
+            "key": {
+                "sn_moduleName": "",
+                "sn_name": "Ann1"
+            },
+            "value": 100
+        },
+        {
+            "key": {
+                "sn_moduleName": "",
+                "sn_name": "Ann2"
+            },
+            "value": "module stuff"
+        }
+    ],
+    "m_declOrder": [
+        "Ann1",
+        "Ann2",
+        "Ann3",
+        "Ann4",
+        "MyStruct"
+    ],
+    "m_decls": {
+        "Ann1": {
+            "d_annotations": [],
+            "d_name": "Ann1",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "RT_Primitive": "Int32"
+                        }
+                    },
+                    "t_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "Ann2": {
+            "d_annotations": [],
+            "d_name": "Ann2",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "RT_Primitive": "String"
+                        }
+                    },
+                    "t_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "Ann3": {
+            "d_annotations": [],
+            "d_name": "Ann3",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "f1",
+                            "f_serializedName": "f1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "String"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f2",
+                            "f_serializedName": "f2",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "String"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "Ann4": {
+            "d_annotations": [],
+            "d_name": "Ann4",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "RT_Primitive": "Void"
+                        }
+                    },
+                    "t_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "MyStruct": {
+            "d_annotations": [
+                {
+                    "key": {
+                        "sn_moduleName": "",
+                        "sn_name": "Ann1"
+                    },
+                    "value": 42
+                },
+                {
+                    "key": {
+                        "sn_moduleName": "",
+                        "sn_name": "Ann2"
+                    },
+                    "value": "asdfa"
+                }
+            ],
+            "d_name": "MyStruct",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [
+                                {
+                                    "key": {
+                                        "sn_moduleName": "sys.annotations",
+                                        "sn_name": "Doc"
+                                    },
+                                    "value": "The X coordinate\n"
+                                }
+                            ],
+                            "f_name": "x",
+                            "f_serializedName": "x",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Int32"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [
+                                {
+                                    "key": {
+                                        "sn_moduleName": "sys.annotations",
+                                        "sn_name": "Doc"
+                                    },
+                                    "value": "The Y coordinate\n"
+                                }
+                            ],
+                            "f_name": "y",
+                            "f_serializedName": "y",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Int32"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [
+                                {
+                                    "key": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "Ann3"
+                                    },
+                                    "value": {
+                                        "f1": "a",
+                                        "f2": "b"
+                                    }
+                                },
+                                {
+                                    "key": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "Ann4"
+                                    },
+                                    "value": null
+                                }
+                            ],
+                            "f_name": "name",
+                            "f_serializedName": "name",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "String"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        }
+    },
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "test"
+}

@@ -1,0 +1,170 @@
+{
+    "m0_annotations": [],
+    "m0_decls": [
+        {
+            "Decl0_Decl": {
+                "d_annotations": [],
+                "d_name": "Role",
+                "d_type": {
+                    "Decl_Union": {
+                        "u_fields": [
+                            {
+                                "f_annotations": [
+                                    {
+                                        "key": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "SerializedName"
+                                        },
+                                        "value": "u"
+                                    }
+                                ],
+                                "f_name": "underling",
+                                "f_serializedName": "underling",
+                                "f_type": {
+                                    "parameters": [],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "Void"
+                                    }
+                                }
+                            },
+                            {
+                                "f_annotations": [
+                                    {
+                                        "key": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "SerializedName"
+                                        },
+                                        "value": "b"
+                                    }
+                                ],
+                                "f_name": "boss",
+                                "f_serializedName": "boss",
+                                "f_type": {
+                                    "parameters": [],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "Void"
+                                    }
+                                }
+                            },
+                            {
+                                "f_annotations": [
+                                    {
+                                        "key": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "SerializedName"
+                                        },
+                                        "value": "sb"
+                                    }
+                                ],
+                                "f_name": "superBoss",
+                                "f_serializedName": "superBoss",
+                                "f_type": {
+                                    "parameters": [],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "Void"
+                                    }
+                                }
+                            }
+                        ],
+                        "u_typeParams": []
+                    }
+                },
+                "d_version": null
+            }
+        },
+        {
+            "Decl0_Decl": {
+                "d_annotations": [],
+                "d_name": "Person",
+                "d_type": {
+                    "Decl_Struct": {
+                        "s_fields": [
+                            {
+                                "f_annotations": [
+                                    {
+                                        "key": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "SerializedName"
+                                        },
+                                        "value": "fn"
+                                    }
+                                ],
+                                "f_name": "firstName",
+                                "f_serializedName": "firstName",
+                                "f_type": {
+                                    "parameters": [],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "String"
+                                    }
+                                }
+                            },
+                            {
+                                "f_annotations": [],
+                                "f_name": "lastName",
+                                "f_serializedName": "lastName",
+                                "f_type": {
+                                    "parameters": [],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "String"
+                                    }
+                                }
+                            },
+                            {
+                                "f_annotations": [],
+                                "f_name": "age",
+                                "f_serializedName": "age",
+                                "f_type": {
+                                    "parameters": [],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "Int16"
+                                    }
+                                }
+                            },
+                            {
+                                "f_annotations": [],
+                                "f_name": "role",
+                                "f_serializedName": "role",
+                                "f_type": {
+                                    "parameters": [],
+                                    "typeRef": {
+                                        "sn_moduleName": "",
+                                        "sn_name": "Role"
+                                    }
+                                }
+                            }
+                        ],
+                        "s_typeParams": []
+                    }
+                },
+                "d_version": null
+            }
+        },
+        {
+            "Decl0_Annotation": {
+                "a0_annotationName": {
+                    "sn_moduleName": "",
+                    "sn_name": "SerializedName"
+                },
+                "a0_target": {
+                    "ATField": {
+                        "decl": "Person",
+                        "field": "lastName"
+                    }
+                },
+                "a0_value": "ln"
+            }
+        }
+    ],
+    "m0_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m0_name": "test20"
+}

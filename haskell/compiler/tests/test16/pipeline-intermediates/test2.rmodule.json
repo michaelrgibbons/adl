@@ -1,0 +1,37 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [
+        "A"
+    ],
+    "m_decls": {
+        "A": {
+            "d_annotations": [],
+            "d_name": "A",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "a",
+                            "f_serializedName": "a",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "RT_Primitive": "Int32"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        }
+    },
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "test2"
+}

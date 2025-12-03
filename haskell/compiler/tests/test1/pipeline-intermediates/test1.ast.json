@@ -1,0 +1,10 @@
+{
+    "annotations": [],
+    "decls": {},
+    "imports": [
+        {
+            "moduleName": "sys.annotations"
+        }
+    ],
+    "name": "test1"
+}

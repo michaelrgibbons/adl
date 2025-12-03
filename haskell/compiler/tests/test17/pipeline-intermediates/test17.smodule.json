@@ -1,0 +1,476 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [
+        "Pair",
+        "T1",
+        "T2",
+        "T3",
+        "X1",
+        "X2"
+    ],
+    "m_decls": {
+        "Pair": {
+            "d_annotations": [],
+            "d_name": "Pair",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "v1",
+                            "f_serializedName": "v1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "A"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "v2",
+                            "f_serializedName": "v2",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "B"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": [
+                        "A",
+                        "B"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "T1": {
+            "d_annotations": [],
+            "d_name": "T1",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "Int32"
+                        }
+                    },
+                    "t_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "T2": {
+            "d_annotations": [],
+            "d_name": "T2",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "A"
+                                }
+                            },
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Int32"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "Pair"
+                        }
+                    },
+                    "t_typeParams": [
+                        "A"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "T3": {
+            "d_annotations": [],
+            "d_name": "T3",
+            "d_type": {
+                "Decl_Typedef": {
+                    "t_typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "A"
+                                }
+                            },
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "B"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "Pair"
+                        }
+                    },
+                    "t_typeParams": [
+                        "A",
+                        "B"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "X1": {
+            "d_annotations": [],
+            "d_name": "X1",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "f1",
+                            "f_serializedName": "f1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Int32"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f2",
+                            "f_serializedName": "f2",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "T1"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f3",
+                            "f_serializedName": "f3",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "T2"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f4",
+                            "f_serializedName": "f4",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "String"
+                                        }
+                                    },
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "T3"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f5",
+                            "f_serializedName": "f5",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "T1"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Vector"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f6",
+                            "f_serializedName": "f6",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [
+                                            {
+                                                "parameters": [],
+                                                "typeRef": {
+                                                    "sn_moduleName": "",
+                                                    "sn_name": "String"
+                                                }
+                                            }
+                                        ],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "T2"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Vector"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f7",
+                            "f_serializedName": "f7",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [
+                                            {
+                                                "parameters": [],
+                                                "typeRef": {
+                                                    "sn_moduleName": "",
+                                                    "sn_name": "String"
+                                                }
+                                            },
+                                            {
+                                                "parameters": [],
+                                                "typeRef": {
+                                                    "sn_moduleName": "",
+                                                    "sn_name": "String"
+                                                }
+                                            }
+                                        ],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "T3"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Vector"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": []
+                }
+            },
+            "d_version": null
+        },
+        "X2": {
+            "d_annotations": [],
+            "d_name": "X2",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "f1",
+                            "f_serializedName": "f1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Int32"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f2",
+                            "f_serializedName": "f2",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "T1"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f3",
+                            "f_serializedName": "f3",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "T2"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f4",
+                            "f_serializedName": "f4",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "String"
+                                        }
+                                    },
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "String"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "T3"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f5",
+                            "f_serializedName": "f5",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "T1"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Vector"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f6",
+                            "f_serializedName": "f6",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [
+                                            {
+                                                "parameters": [],
+                                                "typeRef": {
+                                                    "sn_moduleName": "",
+                                                    "sn_name": "String"
+                                                }
+                                            }
+                                        ],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "T2"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Vector"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "f7",
+                            "f_serializedName": "f7",
+                            "f_type": {
+                                "parameters": [
+                                    {
+                                        "parameters": [
+                                            {
+                                                "parameters": [],
+                                                "typeRef": {
+                                                    "sn_moduleName": "",
+                                                    "sn_name": "String"
+                                                }
+                                            },
+                                            {
+                                                "parameters": [],
+                                                "typeRef": {
+                                                    "sn_moduleName": "",
+                                                    "sn_name": "String"
+                                                }
+                                            }
+                                        ],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "T3"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Vector"
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": []
+                }
+            },
+            "d_version": null
+        }
+    },
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "test17"
+}

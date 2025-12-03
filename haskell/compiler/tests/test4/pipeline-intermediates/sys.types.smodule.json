@@ -1,0 +1,286 @@
+{
+    "m_annotations": [],
+    "m_declOrder": [
+        "Pair",
+        "Either",
+        "Maybe",
+        "Result",
+        "MapEntry",
+        "Map",
+        "Set"
+    ],
+    "m_decls": {
+        "Either": {
+            "d_annotations": [],
+            "d_name": "Either",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "left",
+                            "f_serializedName": "left",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "T1"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "right",
+                            "f_serializedName": "right",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "T2"
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": [
+                        "T1",
+                        "T2"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "Map": {
+            "d_annotations": [],
+            "d_name": "Map",
+            "d_type": {
+                "Decl_Newtype": {
+                    "n_default": null,
+                    "n_typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "K"
+                                        }
+                                    },
+                                    {
+                                        "parameters": [],
+                                        "typeRef": {
+                                            "sn_moduleName": "",
+                                            "sn_name": "V"
+                                        }
+                                    }
+                                ],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "MapEntry"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "Vector"
+                        }
+                    },
+                    "n_typeParams": [
+                        "K",
+                        "V"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "MapEntry": {
+            "d_annotations": [],
+            "d_name": "MapEntry",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "key",
+                            "f_serializedName": "k",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "K"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "value",
+                            "f_serializedName": "v",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "V"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": [
+                        "K",
+                        "V"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "Maybe": {
+            "d_annotations": [],
+            "d_name": "Maybe",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "nothing",
+                            "f_serializedName": "nothing",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "Void"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "just",
+                            "f_serializedName": "just",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "T"
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "Pair": {
+            "d_annotations": [],
+            "d_name": "Pair",
+            "d_type": {
+                "Decl_Struct": {
+                    "s_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "v1",
+                            "f_serializedName": "v1",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "T1"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "v2",
+                            "f_serializedName": "v2",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "T2"
+                                }
+                            }
+                        }
+                    ],
+                    "s_typeParams": [
+                        "T1",
+                        "T2"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "Result": {
+            "d_annotations": [],
+            "d_name": "Result",
+            "d_type": {
+                "Decl_Union": {
+                    "u_fields": [
+                        {
+                            "f_annotations": [],
+                            "f_name": "ok",
+                            "f_serializedName": "ok",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "T"
+                                }
+                            }
+                        },
+                        {
+                            "f_annotations": [],
+                            "f_name": "error",
+                            "f_serializedName": "error",
+                            "f_type": {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "E"
+                                }
+                            }
+                        }
+                    ],
+                    "u_typeParams": [
+                        "T",
+                        "E"
+                    ]
+                }
+            },
+            "d_version": null
+        },
+        "Set": {
+            "d_annotations": [],
+            "d_name": "Set",
+            "d_type": {
+                "Decl_Newtype": {
+                    "n_default": null,
+                    "n_typeExpr": {
+                        "parameters": [
+                            {
+                                "parameters": [],
+                                "typeRef": {
+                                    "sn_moduleName": "",
+                                    "sn_name": "T"
+                                }
+                            }
+                        ],
+                        "typeRef": {
+                            "sn_moduleName": "",
+                            "sn_name": "Vector"
+                        }
+                    },
+                    "n_typeParams": [
+                        "T"
+                    ]
+                }
+            },
+            "d_version": null
+        }
+    },
+    "m_imports": [
+        {
+            "Import_Module": "sys.annotations"
+        }
+    ],
+    "m_name": "sys.types"
+}
