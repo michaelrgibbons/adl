@@ -2,6 +2,8 @@
 module ADL.Compiler.Backends.Java(
   generate,
   generateFromRModules,
+  -- Generate Code structures (for pipeline-intermediates)
+  generateCodeFromRModules,
   JavaFlags(..),
   CodeGenProfile(..),
   defaultCodeGenProfile,
@@ -68,6 +70,54 @@ generateFromRModules jf fileWriter moduleNames rmm = catchAllExceptions $ do
                           (mkJavaPackageFn cgp rmm (jf_package jf))
                           mod
       return ()
+
+-- | Generate Code structures from pre-loaded RModules (for pipeline-intermediates)
+-- Returns a map from file path to Code structure
+generateCodeFromRModules :: JavaFlags -> [ModuleName] -> RModuleMap -> EIOT (Map.Map FilePath Code)
+generateCodeFromRModules jf moduleNames rmm = catchAllExceptions $ do
+  let cgp = jf_codeGenProfile jf
+  let ms = filter (\rm -> m_name rm `elem` moduleNames) (Map.elems rmm)
+  codeMap <- foldM (generateModuleCode cgp) Map.empty ms
+  return codeMap
+  where
+    generateModuleCode cgp acc mod = do
+      if generateCode (m_annotations mod)
+        then do
+          codes <- generateCodeForModule cgp jf (mkJavaPackageFn cgp rmm (jf_package jf)) mod
+          return $ Map.union acc codes
+        else return acc
+
+-- | Generate Code structures for a single module (without writing to files)
+generateCodeForModule :: CodeGenProfile -> JavaFlags -> JavaPackageFn -> RModule -> EIO T.Text (Map.Map FilePath Code)
+generateCodeForModule codeProfile jf javaPackageFn m0 = do
+  let moduleName = m_name m
+      m = ( associateCustomTypes getCustomType moduleName
+          . removeModuleTypedefs
+          . expandModuleTypedefs
+          ) m0
+      decls = Map.elems (m_decls m)
+  
+  checkCustomSerializations m
+  
+  codes <- for decls $ \decl -> do
+    let generateType = case d_customType decl of
+          Nothing -> generateCode (d_annotations decl)
+          (Just ct) -> ct_generateType ct
+        filePath = javaClassFilePath (javaClass (javaPackageFn moduleName) (d_name decl))
+    
+    if generateType
+      then do
+        classFile <- case d_type decl of
+          (Decl_Struct s) -> return (generateStruct codeProfile moduleName javaPackageFn decl s)
+          (Decl_Union u)
+            | isEnumeration u -> return (generateEnum codeProfile moduleName javaPackageFn decl u)
+            | otherwise       -> return (generateUnion codeProfile moduleName javaPackageFn decl u)
+          (Decl_Newtype n) -> return (generateNewtype codeProfile moduleName javaPackageFn decl n)
+          (Decl_Typedef _) -> eioError "BUG: typedefs should have been eliminated"
+        return $ Just (filePath, classFileCode classFile)
+      else return Nothing
+  
+  return $ Map.fromList $ catMaybes codes
 
 generateModules :: AdlFlags -> JavaFlags -> FileWriter -> [ModuleName] -> EIOT (Set.Set JavaClass)
 generateModules af jf fileWriter moduleNames = do

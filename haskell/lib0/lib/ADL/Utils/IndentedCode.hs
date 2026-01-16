@@ -6,6 +6,8 @@ module ADL.Utils.IndentedCode where
 import qualified Data.Char as C
 import qualified Data.Text as T
 import qualified Data.List as L
+import qualified Data.Aeson as JSON
+import qualified Data.Vector as V
 
 import qualified Data.Semigroup as S
 import Data.Monoid
@@ -18,6 +20,60 @@ data Code = CEmpty
           | CAppend Code Code
           | CIndent Code
           deriving (Show)
+
+-- | ToJSON instance for Code
+-- Matches the Rust serde format with #[serde(tag = "tag", content = "content")]
+-- 
+-- Examples:
+--   CEmpty         -> {"tag": "Empty"}
+--   CLine "x"      -> {"tag": "Line", "content": "x"}
+--   CIndent c      -> {"tag": "Indent", "content": <c>}
+--   CAppend c1 c2  -> {"tag": "Append", "content": [<c1>, <c2>]}
+--   CSpan c1 c2    -> {"tag": "Span", "content": [<c1>, <c2>]}
+instance JSON.ToJSON Code where
+  toJSON CEmpty = JSON.object ["tag" JSON..= ("Empty" :: T.Text)]
+  toJSON (CLine t) = JSON.object 
+    [ "tag" JSON..= ("Line" :: T.Text)
+    , "content" JSON..= t 
+    ]
+  toJSON (CIndent c) = JSON.object 
+    [ "tag" JSON..= ("Indent" :: T.Text)
+    , "content" JSON..= c 
+    ]
+  toJSON (CAppend c1 c2) = JSON.object 
+    [ "tag" JSON..= ("Append" :: T.Text)
+    , "content" JSON..= JSON.Array (V.fromList [JSON.toJSON c1, JSON.toJSON c2])
+    ]
+  toJSON (CSpan c1 c2) = JSON.object 
+    [ "tag" JSON..= ("Span" :: T.Text)
+    , "content" JSON..= JSON.Array (V.fromList [JSON.toJSON c1, JSON.toJSON c2])
+    ]
+
+-- | FromJSON instance for Code (for roundtrip testing)
+instance JSON.FromJSON Code where
+  parseJSON = JSON.withObject "Code" $ \o -> do
+    tag <- o JSON..: "tag"
+    case tag :: T.Text of
+      "Empty" -> return CEmpty
+      "Line" -> CLine <$> o JSON..: "content"
+      "Indent" -> CIndent <$> o JSON..: "content"
+      "Append" -> do
+        arr <- o JSON..: "content"
+        case arr of
+          JSON.Array v | V.length v == 2 -> do
+            c1 <- JSON.parseJSON (v V.! 0)
+            c2 <- JSON.parseJSON (v V.! 1)
+            return $ CAppend c1 c2
+          _ -> fail "Append content must be an array of 2 Code values"
+      "Span" -> do
+        arr <- o JSON..: "content"
+        case arr of
+          JSON.Array v | V.length v == 2 -> do
+            c1 <- JSON.parseJSON (v V.! 0)
+            c2 <- JSON.parseJSON (v V.! 1)
+            return $ CSpan c1 c2
+          _ -> fail "Span content must be an array of 2 Code values"
+      _ -> fail $ "Unknown Code tag: " ++ T.unpack tag
 
 instance S.Semigroup Code where
   (<>) = CAppend

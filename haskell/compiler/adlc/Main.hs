@@ -9,6 +9,7 @@ import qualified ADL.Compiler.Backends.Java as J
 import qualified ADL.Compiler.Backends.Javascript as JS
 import qualified ADL.Compiler.Backends.Typescript as TS
 import qualified ADL.Compiler.Backends.Rust as RS
+import qualified Data.Set as Set
 import qualified Data.Text as T
 import qualified Data.Text.IO as T
 import qualified Paths_adl_compiler as P
@@ -100,25 +101,43 @@ runAst args = do
       ]
 
 -- | Generate pipeline intermediates for debugging/validation
+-- | Generate pipeline intermediates for debugging/validation
 runPipelineIntermediates args0 =
   case getOpt Permute optDescs args0 of
     (opts, files, []) -> do
       libDir <- liftIO $ getLibDir
       let af = stdAdlFlags libDir []
-      let flags = buildFlags af () opts
+      let flags = buildFlags af defaultPipelineFlags opts
       let outputDir = oa_outputPath (f_output flags)
-      A.generatePipelineIntermediates (f_adl flags) outputDir files
+      let outputs = pf_outputs (f_backend flags)
+      A.generatePipelineIntermediates (f_adl flags) outputDir outputs files
     (_, _, errs) -> eioError (T.pack (concat errs ++ usageInfo header optDescs))
   where
-    header = "Usage: adlc pipeline-intermediates [OPTION...] <file>..."
+    header = "Usage: adlc pipeline-intermediates [OPTION...] <file>...\n\nStages: load-ctx, module0, smodule, rmodule, ast, java-code"
+    
+    defaultPipelineFlags = PipelineFlags { pf_outputs = A.allOutputs }
+    
     optDescs =
       [ searchDirOption addToSearchPath
       , outputDirOption setOutputDir
       , mergeFileExtensionOption addToMergeFileExtensions
       , verboseOption setVerbose
+      , stagesOption
       ]
+    
+    stagesOption =
+      Option "" ["stages"]
+        (ReqArg parseStages "STAGES")
+        "Comma-separated list of stages to output (default: all)"
+    
+    parseStages s = case A.parseOutputSet s of
+      Left err -> error err
+      Right outputs -> updateBackendFlags (\pf -> pf { pf_outputs = outputs })
 
-
+-- | Flags for pipeline-intermediates command
+data PipelineFlags = PipelineFlags {
+  pf_outputs :: A.OutputSet
+}
 runHaskell args = do
   libDir <- liftIO $ getLibDir
   let af = stdAdlFlags libDir ["adl-hs"]

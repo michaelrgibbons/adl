@@ -132,7 +132,7 @@ runPipelineIntermediates ipaths filePaths epath = do
   tdir <- getTemporaryDirectory
   tempDir <- createTempDirectory tdir "adl.pipeline."
   let af = adlFlags{af_searchPath=[stdsrc] <> ipaths, af_mergeFileExtensions=[".ann"]}
-  er <- unEIO $ AST.generatePipelineIntermediates af tempDir filePaths
+  er <- unEIO $ AST.generatePipelineIntermediates af tempDir AST.allOutputs filePaths
   processCompilerOutput epath tempDir er
 
 -- | Load SModule JSON files and produce AST output (roundtrip test)
