@@ -62,7 +62,7 @@ generate af rf fileWriter moduleNames = catchAllExceptions  $ do
   generateModFiles rf fileWriter (catMaybes mms)
   when (rs_includeRuntime rf) (generateRuntime af rf fileWriter)
 
--- | Generate Rust code from pre-loaded RModules (for roundtrip testing)
+-- | Generate from pre-loaded RModules (for roundtrip testing)
 generateFromRModules :: RustFlags -> FileWriter -> [ModuleName] -> RModuleMap -> EIOT ()
 generateFromRModules rf fileWriter moduleNames rmm = catchAllExceptions $ do
   let ms = filter (\rm -> m_name rm `elem` moduleNames) (M.elems rmm)

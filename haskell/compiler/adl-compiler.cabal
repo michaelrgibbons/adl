@@ -73,7 +73,9 @@ executable adlc
   default-extensions: OverloadedStrings, ScopedTypeVariables, FlexibleInstances, NondecreasingIndentation
   ghc-options:       -fwarn-incomplete-patterns
   other-modules:      Paths_adl_compiler
-  build-depends:      base
+  build-depends:      containers ^>=0.6.8
+                    , unordered-containers
+                    , base
                     , text
                     , mtl
                     , filepath
